@@ -1,0 +1,566 @@
+[
+    {
+        "nid": "Unit_desc",
+        "text": "Verifica las unidades que tienes a la mano."
+    },
+    {
+        "nid": "Unit",
+        "text": "Unidades"
+    },
+    {
+        "nid": "Objective_desc",
+        "text": "Verifica el objetivo."
+    },
+    {
+        "nid": "Objective",
+        "text": "Objetivo"
+    },
+    {
+        "nid": "Options_desc",
+        "text": "Cambia el sonido y los controles."
+    },
+    {
+        "nid": "Opctions",
+        "text": "Opciones"
+    },
+    {
+        "nid": "Suspend_desc",
+        "text": "Guarda el juego para m\u00e1s tarde."
+    },
+    {
+        "nid": "Save_desc",
+        "text": "Guarda el juego."
+    },
+    {
+        "nid": "Save",
+        "text": "Guardar"
+    },
+    {
+        "nid": "End_desc",
+        "text": "Culminar el turno."
+    },
+    {
+        "nid": "End",
+        "text": "Terminar"
+    },
+    {
+        "nid": "Quit_Game_desc",
+        "text": "Cerrar el juego."
+    },
+    {
+        "nid": "Turnwheel_desc",
+        "text": "Puedes hacer acciones previas."
+    },
+    {
+        "nid": "Turnwheel",
+        "text": "Reloj"
+    },
+    {
+        "nid": "Turnwheel_empty",
+        "text": "\u00a1No puedes usarlo!"
+    },
+    {
+        "nid": "Rescue_desc",
+        "text": "Selecciona una unidad para rescatar."
+    },
+    {
+        "nid": "Take_desc",
+        "text": "Take the traveler from an adjacent unit."
+    },
+    {
+        "nid": "Drop_desc",
+        "text": "Select which tile to drop the unit into."
+    },
+    {
+        "nid": "Give_desc",
+        "text": "Give the traveler to an adjacent unit."
+    },
+    {
+        "nid": "Trade_desc",
+        "text": "Selecciona una unidad con la que intercambiar."
+    },
+    {
+        "nid": "Talk_desc",
+        "text": "Selecciona una unidad con la que hablar."
+    },
+    {
+        "nid": "Talk",
+        "text": "Hablar"
+    },
+    {
+        "nid": "Config_desc",
+        "text": "Cambia las configuraciones."
+    },
+    {
+        "nid": "Controls_desc",
+        "text": "Cambia los controles."
+    },
+    {
+        "nid": "Get_Input_desc",
+        "text": "Pulsa una nueva tecla (o retroceder para quitar)."
+    },
+    {
+        "nid": "unit_speed_desc",
+        "text": "Cambia el movimiento de las unidades."
+    },
+    {
+        "nid": "animation_desc",
+        "text": "Ense\u00f1a las animaciones de combate."
+    },
+    {
+        "nid": "text_speed_desc",
+        "text": "Cambia la velocidad del texto."
+    },
+    {
+        "nid": "cursor_speed_desc",
+        "text": "Change cursor speed."
+    },
+    {
+        "nid": "show_terrain_desc",
+        "text": "Show Terrain Info window."
+    },
+    {
+        "nid": "show_objective_desc",
+        "text": "Ve el objetivo del capitulo."
+    },
+    {
+        "nid": "display_hints_desc",
+        "text": "Show tutorial popups."
+    },
+    {
+        "nid": "confirm_end_desc",
+        "text": "Ask again before manually ending turn?"
+    },
+    {
+        "nid": "autoend_turn_desc",
+        "text": "Termina el turno cuando no se puede mover ninguna unidad."
+    },
+    {
+        "nid": "sound_volume_desc",
+        "text": "Cambia el volumen de los sonidos."
+    },
+    {
+        "nid": "music_volume_desc",
+        "text": "Cambia el volumen de la musica."
+    },
+    {
+        "nid": "hp_map_cull_desc",
+        "text": "Change what kind of units should display HP."
+    },
+    {
+        "nid": "hp_map_team_desc",
+        "text": "Change which teams should display HP bars."
+    },
+    {
+        "nid": "autocursor_desc",
+        "text": "Set cursor to start on main hero."
+    },
+    {
+        "nid": "screen_size_desc",
+        "text": "Cambia el tama\u00f1o de la pantalla."
+    },
+    {
+        "nid": "mouse_desc",
+        "text": "Enable mouse controls."
+    },
+    {
+        "nid": "talk_boop_desc",
+        "text": "Whether text should make a sound."
+    },
+    {
+        "nid": "show_bounds_desc",
+        "text": "Display playable area bounds?"
+    },
+    {
+        "nid": "grid_opacity_desc",
+        "text": "Change grid opacity."
+    },
+    {
+        "nid": "keymap_desc",
+        "text": "Change keyboard bindings."
+    },
+    {
+        "nid": "get_input_desc",
+        "text": "Press a new key (or BACK to quit)"
+    },
+    {
+        "nid": "STR_desc",
+        "text": "El poder fisico. A mayor n\u00famero, mayor da\u00f1o fisico har\u00e1s."
+    },
+    {
+        "nid": "MAG_desc",
+        "text": "El poder magico. A mayor n\u00famero, mayor da\u00f1o magico har\u00e1s."
+    },
+    {
+        "nid": "SKL_desc",
+        "text": "La habilidad para pelear. Aumenta la precisi\u00f3n y los criticos."
+    },
+    {
+        "nid": "SPD_desc",
+        "text": "Afecta a la evasi\u00f3n y a la velocidad de ataque."
+    },
+    {
+        "nid": "DEF_desc",
+        "text": "Reduce el da\u00f1o fisico."
+    },
+    {
+        "nid": "RES_desc",
+        "text": "Reduce el da\u00f1o magico."
+    },
+    {
+        "nid": "LCK_desc",
+        "text": "La suerte afecta la esquiva y el critico."
+    },
+    {
+        "nid": "MOV_desc",
+        "text": "La distancia que puedes recorrer en un turno."
+    },
+    {
+        "nid": "CON_desc",
+        "text": "Constitution. Affects how well the unit can wield heavier weapons."
+    },
+    {
+        "nid": "Aid_desc",
+        "text": "Max rescuing constitution. Units with greater Con cannot be rescued."
+    },
+    {
+        "nid": "Trv_desc",
+        "text": "\u00bfA quien est\u00e1s llevando?"
+    },
+    {
+        "nid": "Affin_desc",
+        "text": "Determines bonuses given to other units in supports."
+    },
+    {
+        "nid": "NoAffin_desc",
+        "text": "Determines bonuses given to other units in supports."
+    },
+    {
+        "nid": "Rating_desc",
+        "text": "Holistic combat rating."
+    },
+    {
+        "nid": "Ftg_desc",
+        "text": "Fatigue. A unit whose fatigue exceeds its limit cannot be deployed."
+    },
+    {
+        "nid": "Atk_desc",
+        "text": "Cantidad de da\u00f1o que haras con el arma. Afectado por la defensa."
+    },
+    {
+        "nid": "Hit_desc",
+        "text": "Chance de darle a un enemigo. Afectado por el terreno y la esquiva."
+    },
+    {
+        "nid": "Rng_desc",
+        "text": "Weapon Range. A range of 1 can only hit adjacent spaces."
+    },
+    {
+        "nid": "Avoid_desc",
+        "text": "Habilidad para esquivar ataques. Afectado por la precisi\u00f3n enemiga."
+    },
+    {
+        "nid": "AS_desc",
+        "text": "Velocidad de ataque. Si supera en 4 a la velocidad enemiga, har\u00e1s doble golpe."
+    },
+    {
+        "nid": "Crit_desc",
+        "text": "Chance de realizar un golpe critico, triplicando el da\u00f1o hecho."
+    },
+    {
+        "nid": "Level_desc",
+        "text": "Nivel de la unidad. Determina cuan fuerte es."
+    },
+    {
+        "nid": "Exp_desc",
+        "text": "Experiencia ganada. Cuando obtenga 100, subira de nivel."
+    },
+    {
+        "nid": "HP_desc",
+        "text": "Puntos de vida. Cuando se reduzcan a 0, morira la unidad."
+    },
+    {
+        "nid": "armory_opener",
+        "text": "Esta es mi tienda. {w}{clear}\u00bfQu\u00e9 deseas?"
+    },
+    {
+        "nid": "armory_buy",
+        "text": "\u00bfDeseas comprar eso?"
+    },
+    {
+        "nid": "armory_back",
+        "text": "\u00bfHabr\u00e1 algo m\u00e1s que te pueda ofrecer?"
+    },
+    {
+        "nid": "armory_leave",
+        "text": "\u00a1Ven de nuevo cuando quieras!"
+    },
+    {
+        "nid": "vendor_opener",
+        "text": "Esta es mi tienda. {w}{clear}\u00bfQu\u00e9 deseas?"
+    },
+    {
+        "nid": "vendor_buy",
+        "text": "\u00bfDeseas comprar eso?"
+    },
+    {
+        "nid": "vendor_back",
+        "text": "\u00bfHabr\u00e1 algo m\u00e1s que te pueda ofrecer?"
+    },
+    {
+        "nid": "vendor_leave",
+        "text": "\u00a1Ven de nuevo cuando quieras!"
+    },
+    {
+        "nid": "shop_again",
+        "text": "\u00bfDeseas algo m\u00e1s?"
+    },
+    {
+        "nid": "shop_buy_again",
+        "text": "\u00bfVas a comprar algo m\u00e1s?"
+    },
+    {
+        "nid": "shop_sell_again",
+        "text": "\u00bfVas a vender algo m\u00e1s?"
+    },
+    {
+        "nid": "shop_convoy",
+        "text": "\u00bfEnviarlo al convoy?"
+    },
+    {
+        "nid": "shop_max",
+        "text": "Your hands are full. {w}{clear}If you had a convoy, I could send it there... {w}{clear}Anything else I can do for you?"
+    },
+    {
+        "nid": "shop_no_money",
+        "text": "Disculpa, no tienes suficiente dinero."
+    },
+    {
+        "nid": "shop_check",
+        "text": "\u00bfSeguro?"
+    },
+    {
+        "nid": "shop_no_value",
+        "text": "No puedes vender eso."
+    },
+    {
+        "nid": "config_desc",
+        "text": "Change settings."
+    },
+    {
+        "nid": "record_header",
+        "text": "Nombre del Cap       Turnos        MVP"
+    },
+    {
+        "nid": "mvp_record_header",
+        "text": "Rango    Nombre        Muertes    Da\u00f1o    Curaci\u00f3n"
+    },
+    {
+        "nid": "unit_record_header",
+        "text": "Nombre del Cap        Muertes    Da\u00f1o    Curaci\u00f3n"
+    },
+    {
+        "nid": "Item_desc",
+        "text": "Ver inventario y los objetos."
+    },
+    {
+        "nid": "Wait_desc",
+        "text": "Quedarse quieto."
+    },
+    {
+        "nid": "Visit_desc",
+        "text": "Visitar un lugar."
+    },
+    {
+        "nid": "Armory_desc",
+        "text": "Enter a weapon shop."
+    },
+    {
+        "nid": "Vendor_desc",
+        "text": "Enter a magic and item shop."
+    },
+    {
+        "nid": "Spells_desc",
+        "text": "Use a spell from the inventory."
+    },
+    {
+        "nid": "Attack_desc",
+        "text": "Attack an enemy with a weapon in the inventory."
+    },
+    {
+        "nid": "Steal_desc",
+        "text": "Take an item from an adjacent enemy."
+    },
+    {
+        "nid": "Shove_desc",
+        "text": "Push adjacent unit 1 tile away."
+    },
+    {
+        "nid": "Pair Up_desc",
+        "text": "Combine with adjacent ally to support them."
+    },
+    {
+        "nid": "Swap_desc",
+        "text": "Exchange paired units with adjacent ally."
+    },
+    {
+        "nid": "Separate_desc",
+        "text": "Release paired unit onto adjacent tile."
+    },
+    {
+        "nid": "Transfer_desc",
+        "text": "Da la unidad que est\u00e1 emparejada."
+    },
+    {
+        "nid": "Facil_desc",
+        "text": "Una dificultad para cualquier iniciante. Obtienes mejoras en el principio."
+    },
+    {
+        "nid": "Normal_desc",
+        "text": "Una dificultad para un conocedor de este tipo de hackroms. No obtienes mejoras."
+    },
+    {
+        "nid": "Dificil_desc",
+        "text": "Una dificultad para un experto en estos mapas. Los enemigos obtienen ciertas ventajas."
+    },
+    {
+        "nid": "Maniatico_desc",
+        "text": "Una dificultad para dementes. Los enemigos son bastante fuertes."
+    },
+    {
+        "nid": "Los Doce Guerreros_desc",
+        "text": "La dificultad suprema. Las bonificaciones de crecimientos por Sangre Santa se nulifican, ninguna de tus unidades puede usar armas sagadas y los enemigos son m\u00e1s fuertes."
+    },
+    {
+        "nid": "Casual_desc",
+        "text": "Las unidades regresaran al final del capitulo si caen en batalla."
+    },
+    {
+        "nid": "Classic_desc",
+        "text": "Las unidades moriran permanentemente si caen en batalla."
+    },
+    {
+        "nid": "MANA",
+        "text": "Mana"
+    },
+    {
+        "nid": "MANA_desc",
+        "text": "La magia necesaria para ejecutar un hechizo. Sin esta, estaras a merced de los enemigos."
+    },
+    {
+        "nid": "shop_opener",
+        "text": "\u00a1Arregla, arregla, que si no se rompera!"
+    },
+    {
+        "nid": "shop_buy",
+        "text": "\u00a1Tu arma esta lista!"
+    },
+    {
+        "nid": "_attribution",
+        "text": "Sebasti\u00e1n JHV"
+    },
+    {
+        "nid": "GAUGE",
+        "text": "Carga"
+    },
+    {
+        "nid": "GAUGE_desc",
+        "text": "Aumenta cuando est\u00e1s emparejado. Al llegar al limite, no recibiras da\u00f1o por un ataque."
+    },
+    {
+        "nid": "Random_desc",
+        "text": "Crecimientos completamente aleatorios. Para cada estadistica, el n\u00famero rotara entre 0 y 99. Si el n\u00famero es menor que la tasa de crecimiento, aumentaras esa estadistica."
+    },
+    {
+        "nid": "Fixed_desc",
+        "text": "Las unidades siempre tendran sus crecimientos fijos, lo cual si su crecimiento es del 50%, crecera una estadistica cada dos niveles. "
+    },
+    {
+        "nid": "Dynamic_desc",
+        "text": "Como Random, solo que si una unidad falla en crecer una estadistica, en el siguiente nivel tendr\u00e1 m\u00e1s probabilidades de subirla."
+    },
+    {
+        "nid": "Lucky_desc",
+        "text": "Todas tus unidades creceran al menos un punto por Nivel. Ideal si no te quieres estresar."
+    },
+    {
+        "nid": "Bexp_desc",
+        "text": "Todas tus unidades creceran 3 puntos por Nivel. No importa si todos los crecimientos est\u00e1n en 100%, siempre creceran 3. Dependiendo de estos se sumara a la estadistica."
+    },
+    {
+        "nid": "Random",
+        "text": "Aleatorio"
+    },
+    {
+        "nid": "Dynamic",
+        "text": "Dinamico"
+    },
+    {
+        "nid": "Fixed",
+        "text": "Rigido"
+    },
+    {
+        "nid": "Lucky",
+        "text": "Suertudo"
+    },
+    {
+        "nid": "Bexp",
+        "text": "Experiencia Bonus"
+    },
+    {
+        "nid": "Rescue",
+        "text": "Rescatar"
+    },
+    {
+        "nid": "Support",
+        "text": "Apoyo"
+    },
+    {
+        "nid": "Support_desc",
+        "text": "Aumenta tu NV de apoyo con la unidad."
+    },
+    {
+        "nid": "HP",
+        "text": "PV"
+    },
+    {
+        "nid": "LV",
+        "text": "NV"
+    },
+    {
+        "nid": "EXP",
+        "text": "EXP"
+    },
+    {
+        "nid": "Seize",
+        "text": "Conquistar"
+    },
+    {
+        "nid": "Seize_desc",
+        "text": "Conquista un castillo para continuar."
+    },
+    {
+        "nid": "Manage",
+        "text": "Administrar"
+    },
+    {
+        "nid": "Convos",
+        "text": "Conversaciones"
+    },
+    {
+        "nid": "Bonus EXP",
+        "text": "Extra Experiencia"
+    },
+    {
+        "nid": "Codex",
+        "text": "Libro"
+    },
+    {
+        "nid": "Options",
+        "text": "Opciones"
+    },
+    {
+        "nid": "shop_no_stock",
+        "text": "\u00a1Ups, disculpad, que se me acabaron!"
+    }
+]

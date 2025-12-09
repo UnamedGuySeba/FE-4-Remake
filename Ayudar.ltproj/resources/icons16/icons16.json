@@ -1,0 +1,1291 @@
+[
+    {
+        "nid": "Affinity",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Anima",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Axe",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Boosters",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Bow",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Consumable",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Dark",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Lance",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Light",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Neutral",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Skills",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Staff",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Sword",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Valuable",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "wexp_icons",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Habilidades",
+        "subicon_dict": {
+            "Habilidades 5, 42": [
+                5,
+                42
+            ],
+            "Habilidades 0, 14": [
+                0,
+                14
+            ],
+            "Habilidades 0, 34": [
+                0,
+                34
+            ],
+            "Habilidades 0, 31": [
+                0,
+                31
+            ],
+            "Habilidades 2, 34": [
+                2,
+                34
+            ],
+            "Habilidades 0, 0": [
+                0,
+                0
+            ],
+            "Habilidades 10, 50": [
+                10,
+                50
+            ],
+            "Habilidades 8, 30": [
+                8,
+                30
+            ],
+            "Habilidades 0, 18": [
+                0,
+                18
+            ]
+        }
+    },
+    {
+        "nid": "Fuegito",
+        "subicon_dict": {
+            "Fuegito 0, 0": [
+                0,
+                0
+            ]
+        }
+    },
+    {
+        "nid": "Espadita",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Fuegito_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Espadita_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Trueno",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Fuegito_2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Espadita_2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{FuriousHaunter} Heart Broach (Sailor Moon)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{FuriousHaunter} Oricalcum",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 4",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 5",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 7",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 9",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 10",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 11",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 12",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 13",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 14",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 15",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 16",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 17",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 18",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 19",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 20",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 21",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 22",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 23",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 24",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 25",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 26",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 27",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 28",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Accessory 29",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Gem 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Gem 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Gem 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Gem 4",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Gem 5",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Gem 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Pendant 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Pendant 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Pendant 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Pendant 4",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Pendant 5",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Pendant 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Pendant 7",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Maxim} Pendant 8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Body Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Energy Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Guiding Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Bishop's Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Body Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Speed Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Unused Ring 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Unused Ring 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} (Vanilla) Ring Green",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} (Vanilla) Ring Red",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} (Vanilla) Ring White",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Body Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Energy Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Guiding Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring Black",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring Blue",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring Green",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring Red",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring White",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Topazlight} Mage Ring TCG",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Body Ring_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Energy Ring_1",
+        "subicon_dict": {
+            "{2WB} (Vanilla + Blitz) Energy Ring_1 0, 0": [
+                0,
+                0
+            ]
+        }
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Guiding Ring_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Bishop's Ring_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Body Ring_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Speed Ring_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Unused Ring 1_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Unused Ring 2_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} (Vanilla) Ring Green_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} (Vanilla) Ring Red_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} (Vanilla) Ring White_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Body Ring_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Energy Ring_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Guiding Ring_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring Black_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring Blue_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring Green_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring Red_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Ring White_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Topazlight} Mage Ring TCG_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "VIento",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "VIento_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Lanza",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Hachita",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "arquito",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Bastoncito",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Luz",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Darkness",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Trueno_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Trueno_2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Wind",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Wind Magic (1)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Wind Magic (2)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Wind Magic (3)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Wind Magic (4)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Wind Magic (5)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Wind_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Windstorm",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Wind",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Wind 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Wind 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Wind 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Wind 4",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Wind 5",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Wind 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Wind 7",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Elthunder (GBA-Style)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 4",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 5",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 7",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 9",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 10",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 11",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 12",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 13",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 14",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 15",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 16",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 17",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 18",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 19",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 20",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 21",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 22",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Icon Blitz 1) Fire",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Fire",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Fire Magic (1)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Fire Magic (2)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Fire Magic (3)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Fire Magic (4)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Fire Magic (5)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Fire (FEA)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Fire",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Fire 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Fire 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Fire 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Fire 4",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Fire 5",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Fire 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Fire 7",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Icon Blitz 1) Thunder",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Thunder",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Thunder Magic (1)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Thunder Magic (2)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Thunder Magic (3)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Thunder Magic (4)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Thunder Magic (5)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Dire Thunder",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Thunder (FEA)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Thunder",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Thunder 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Thunder 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Thunder 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Thunder 4",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Thunder 5",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Leif} Thunder 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 1_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 2_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 3_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 4_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 5_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 6_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 7_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 8_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 9_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 10_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 11_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 12_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 13_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 14_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 15_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 16_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 17_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 18_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 19_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 20_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 21_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 22_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 23",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 24",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 25",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 26",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 27",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 28",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 29",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 30",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 31",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 32",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 33",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Bargain Band",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Barrier Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Circlet",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Knight Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Leg Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Magic Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Miracle Band",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Paragon Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Power Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Pursuit",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Recover Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Renewal Band",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Return  Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Shield Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Skill Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Speed Ring",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Thiefs Band",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Balmung(FEA)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Book of Naga",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Forseti",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} G\u00e1e Bolg",
+        "subicon_dict": {
+            "{Batima} G\u00e1e Bolg 0, 0": [
+                0,
+                0
+            ]
+        }
+    },
+    {
+        "nid": "{Batima} Gungnir",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Helswath",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Loptous",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Mjolnir",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Mystletainn(FEA)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Tyrfing",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Valflame",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Valkyrie",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Yewfelle",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Gold Gem",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Zelix} icon 175",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Verdadero",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Verdadero_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Bastoncito er",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Lucecita",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Vanilla + Blitz) Binding Blade_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Noble Rapier",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Topazlight} Bolganone",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Topazlight} Bolganone_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Valflame_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Meteor",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Topazlight} Ladyblade",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Fire Sword",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Thiefs Sword",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Holy Crown",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Master Crown",
+        "subicon_dict": {
+            "{Batima} Master Crown 0, 0": [
+                0,
+                0
+            ]
+        }
+    },
+    {
+        "nid": "{Batima} Elwind (GBA-Style)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Tornado",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{SN_Ivan} Thoron",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Image1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Dagger 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Dagger 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Artist Unknown} Dagger 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Ereshkigal} Dagger 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Ereshkigal} Dagger 15",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Poison Dagger",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Image1_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Image1_2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Starlight (DS)",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Seal} (SacredWar) Staff 8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Lisandra Brave} (FE5 Recolor) 189 8x8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Lisandra Brave} (FE5 Recolor) 178 8x8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Lisandra Brave} (FE5 Recolor) 179 8x8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Nickt, MisakaMikoto} icon 002",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 2",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 3",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 4",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 5",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 6",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 7",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 9",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Urvan",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Batima} Ettard",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Icon Blitz 1) Brave Lance",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Lisandra Brave} (FE5 Recolor) 185 8x8",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Anal_bleed_status",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Accost",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Vantage",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "Circlet_1",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{FuriousHaunter} Duel Slashers",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{2WB} (Icon Blitz 1) Devil Sword",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "23",
+        "subicon_dict": {}
+    },
+    {
+        "nid": "{Beansy} Abort",
+        "subicon_dict": {}
+    }
+]

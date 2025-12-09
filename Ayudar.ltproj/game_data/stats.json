@@ -1,0 +1,101 @@
+[
+    {
+        "nid": "HP",
+        "name": "PV",
+        "maximum": 255,
+        "desc": "Puntos de vida. Si llegna a 0, mueres.",
+        "position": "left",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "STR",
+        "name": "Fue",
+        "maximum": 35,
+        "desc": "Fuerza fisica. A m\u00e1s fuerza, m\u00e1s da\u00f1o realizaras.",
+        "position": "left",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "MAG",
+        "name": "Mag",
+        "maximum": 35,
+        "desc": "Poder Magico. A m\u00e1s Magia, m\u00e1s da\u00f1o magico causaras.",
+        "position": "left",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "SKL",
+        "name": "Hab",
+        "maximum": 35,
+        "desc": "Habilidad al combatir. A mayor Hab, mayor chance de acertar y realizar criticos.",
+        "position": "left",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "SPD",
+        "name": "Vel",
+        "maximum": 35,
+        "desc": "La velocidad afecta la esquiva y velocidad de ataque.",
+        "position": "left",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "LCK",
+        "name": "Sue",
+        "maximum": 35,
+        "desc": "La suerte afecta en varias estadisticas.",
+        "position": "right",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "DEF",
+        "name": "Def",
+        "maximum": 35,
+        "desc": "Reduce el da\u00f1o fisico.",
+        "position": "left",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "RES",
+        "name": "Res",
+        "maximum": 35,
+        "desc": "Reduce el da\u00f1o magico.",
+        "position": "left",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "CON",
+        "name": "Con",
+        "maximum": 25,
+        "desc": "Constituci\u00f3n. Una alta Con permite no verse afectado por armas pesadas.",
+        "position": "right",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "MOV",
+        "name": "Mov",
+        "maximum": 15,
+        "desc": "La distancia que puedes recorrer por un turno.",
+        "position": "right",
+        "growth_colors": false,
+        "hidden_stat": false
+    },
+    {
+        "nid": "LEAD",
+        "name": "Lid",
+        "maximum": 5,
+        "desc": "El liderazgo que tiene la unidad. Aumenta +3% de acierto, esquiva y critico.",
+        "position": "right",
+        "growth_colors": false,
+        "hidden_stat": false
+    }
+]

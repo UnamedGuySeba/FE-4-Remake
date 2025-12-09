@@ -1,0 +1,82 @@
+[
+    {
+        "nid": "Lord_soldado",
+        "name": "Soldados",
+        "leader": "Javier"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugadora_Chalpy"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_1",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugadora_Friege"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_2",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugadora_Edda"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_3",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugadora_Velthomer"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_4",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugadora_Dozel"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_5",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugadora_Yngvi"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_6",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugador_Chalpy_2"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_7",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugador_Friege"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_8",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugador_Edda"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_9",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugador_Velthomer"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_10",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugador_Yngvi"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_11",
+        "name": "Ejercito de Sigurd",
+        "leader": "Jugador_Dozel"
+    },
+    {
+        "nid": "Ladrones",
+        "name": "Ladrones",
+        "leader": "Patty"
+    },
+    {
+        "nid": "Ejercito_de_Seliph",
+        "name": "Ejercito de Seliph",
+        "leader": "Seliph"
+    },
+    {
+        "nid": "Ejercito_de_Sigurd_12",
+        "name": "Ejercito de Sigurd",
+        "leader": "Sigurd"
+    }
+]

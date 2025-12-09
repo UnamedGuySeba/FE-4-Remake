@@ -1,0 +1,192 @@
+[
+    {
+        "nid": "Grannvale",
+        "name": "Grannvale",
+        "desc": "Soldados de Grannvale, unicos por su lealtad a su se\u00f1or.",
+        "icon_nid": "KnightEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Mercenarios",
+        "name": "Mercenarios",
+        "desc": "Mercenarios contratados para matar.",
+        "icon_nid": "NeutralEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Heirhein",
+        "name": "Heirhein",
+        "desc": "Soldados de Heirhein.",
+        "icon_nid": "KnightEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Grannvale_1",
+        "name": "Guardia",
+        "desc": "Guardias que protegen el Santuario.",
+        "icon_nid": "KnightEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Piratas",
+        "name": "Piratas",
+        "desc": "Piratas que desean matar a todo aquel que se cruce en su camino.",
+        "icon_nid": "BanditEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Bandit",
+        "name": "Bandidos",
+        "desc": "Bandidos que asalatan a todo al que se les cruce en el camino.",
+        "icon_nid": "NeutralEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Verdanita",
+        "name": "Verdanita",
+        "desc": "Soldados de Verdane.",
+        "icon_nid": "NeutralEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Agustria",
+        "name": "Agustria",
+        "desc": "Soldados de Agustria.",
+        "icon_nid": "KnightEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Wall",
+        "name": "Wall",
+        "desc": "",
+        "icon_nid": "BlankEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Monster",
+        "name": "Monstruo",
+        "desc": "Criaturas que provienen de la misma luz y oscuridad.",
+        "icon_nid": "MonsterEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Monster_1",
+        "name": "\u00bf\u00bf??",
+        "desc": "Extra\u00f1os que andan en trajes oscuros y que asesinan a todo aquel que ven.",
+        "icon_nid": "MonsterEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Monster_2",
+        "name": "Loptianos",
+        "desc": "La secta de Loptous y seguidores fieles a sus ense\u00f1anzas.\nUsan su magia para cosas malignas.",
+        "icon_nid": "MonsterEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Rebeldes",
+        "name": "Rebeldes",
+        "desc": "Los rebeldes de Judgral. Aquellos que se oponen y desean un cambio.",
+        "icon_nid": "ResistanceEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Ciudadanos",
+        "name": "Ciudadanos",
+        "desc": "Ciudadanos que protegen sus tierras.",
+        "icon_nid": "ResistanceEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "New Faction_1",
+        "name": "New Faction_1",
+        "desc": "",
+        "icon_nid": "Army Banners(Blue) {Seal}",
+        "icon_index": [
+            0,
+            2
+        ]
+    },
+    {
+        "nid": "Creyentes",
+        "name": "Creyentes",
+        "desc": "Creyentes del Santo Bragi.",
+        "icon_nid": "TemplarEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "____",
+        "name": "\u00bf?",
+        "desc": "No se sabe quienes son estos...",
+        "icon_nid": "MonsterEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Silesse",
+        "name": "Silesse",
+        "desc": "Soldados de Silesse los cuales protegen su lugar de nacimiento.",
+        "icon_nid": "ConfederacyEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Nordion",
+        "name": "Nordion",
+        "desc": "Soldados de Nordion. Se especializan en su caballer\u00eda.",
+        "icon_nid": "KnightEmblem",
+        "icon_index": [
+            0,
+            0
+        ]
+    }
+]

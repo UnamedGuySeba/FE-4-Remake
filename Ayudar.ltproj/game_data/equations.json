@@ -1,0 +1,194 @@
+[
+    {
+        "nid": "HITPOINTS",
+        "expression": "HP"
+    },
+    {
+        "nid": "MOVEMENT",
+        "expression": "MOV"
+    },
+    {
+        "nid": "ATTACK_SPEED",
+        "expression": "SPD"
+    },
+    {
+        "nid": "DEFENSE_SPEED",
+        "expression": "SPD"
+    },
+    {
+        "nid": "Activaci\u00f3n",
+        "expression": "SPD"
+    },
+    {
+        "nid": "SILENCIO",
+        "expression": "(50 + MAG * 1.5) - RES * 2"
+    },
+    {
+        "nid": "Activaci\u00f3n_1",
+        "expression": "SPD + 20"
+    },
+    {
+        "nid": "HIT",
+        "expression": "SKL*2 + LCK//2"
+    },
+    {
+        "nid": "AVOID",
+        "expression": "SPD*2 + LCK"
+    },
+    {
+        "nid": "CRIT_HIT",
+        "expression": "SKL//2"
+    },
+    {
+        "nid": "CRIT_AVOID",
+        "expression": "LCK"
+    },
+    {
+        "nid": "DAMAGE",
+        "expression": "STR"
+    },
+    {
+        "nid": "DAMAGE_2",
+        "expression": "STR + SPD/4"
+    },
+    {
+        "nid": "DAMAGE_1",
+        "expression": "STR/1.5 + LCK/3"
+    },
+    {
+        "nid": "DEFENSE",
+        "expression": "DEF"
+    },
+    {
+        "nid": "Ayuda",
+        "expression": "DEF + STR/2"
+    },
+    {
+        "nid": "Ayuda_1",
+        "expression": "LCK + DEF/2"
+    },
+    {
+        "nid": "MAGIC_DAMAGE",
+        "expression": "MAG"
+    },
+    {
+        "nid": "MAGIC_DEFENSE",
+        "expression": "RES"
+    },
+    {
+        "nid": "MAGIC_RANGE",
+        "expression": "max(10, MAG + 20//2)"
+    },
+    {
+        "nid": "CRIT_ADD",
+        "expression": "0"
+    },
+    {
+        "nid": "CRIT_MULT",
+        "expression": "3"
+    },
+    {
+        "nid": "SPEED_TO_DOUBLE",
+        "expression": "4"
+    },
+    {
+        "nid": "RATING",
+        "expression": "(HP - 10)//2 + max(STR, MAG) + SKL + SPD + LCK//2 + DEF + RES"
+    },
+    {
+        "nid": "RESCUE_AID",
+        "expression": "max(0, 25 - CON) if 'Mounted' in unit.tags else max(0, CON - 1)"
+    },
+    {
+        "nid": "RESCUE_WEIGHT",
+        "expression": "CON"
+    },
+    {
+        "nid": "STEAL_ATK",
+        "expression": "SPD"
+    },
+    {
+        "nid": "STEAL_DEF",
+        "expression": "SPD"
+    },
+    {
+        "nid": "HEAL",
+        "expression": "MAG*2+10"
+    },
+    {
+        "nid": "MEND",
+        "expression": "MAG*3+10"
+    },
+    {
+        "nid": "RECOVER",
+        "expression": "MAG*4+20"
+    },
+    {
+        "nid": "CONSTITUTION",
+        "expression": "CON"
+    },
+    {
+        "nid": "INITIATIVE",
+        "expression": "SPD"
+    },
+    {
+        "nid": "MANA",
+        "expression": "30"
+    },
+    {
+        "nid": "ZERO",
+        "expression": "0"
+    },
+    {
+        "nid": "LEADERSHIP_HIT",
+        "expression": "3"
+    },
+    {
+        "nid": "LEADERSHIP_AVOID",
+        "expression": "3"
+    },
+    {
+        "nid": "SKILL",
+        "expression": "SKL*3"
+    },
+    {
+        "nid": "SKILLLL",
+        "expression": "STR/2 + DEF * 2"
+    },
+    {
+        "nid": "Defense221",
+        "expression": "HP/2 + DEF"
+    },
+    {
+        "nid": "Ayudadme",
+        "expression": "SKL/2"
+    },
+    {
+        "nid": "ASSDAS",
+        "expression": "SKL*2"
+    },
+    {
+        "nid": "ASSDAS_1",
+        "expression": "4"
+    },
+    {
+        "nid": "Why",
+        "expression": "STR * 1.5"
+    },
+    {
+        "nid": "EQUATION",
+        "expression": "STR + HP/8"
+    },
+    {
+        "nid": "EQUATION_1",
+        "expression": "STR + MOV"
+    },
+    {
+        "nid": "EQUATION_2",
+        "expression": "MAG"
+    },
+    {
+        "nid": "EQUATION_3",
+        "expression": "SKL + 15"
+    }
+]

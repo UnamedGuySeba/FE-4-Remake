@@ -1,0 +1,800 @@
+[
+    {
+        "nid": "Sword",
+        "name": "Espada",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Axe",
+                "weapon_rank": "All",
+                "damage": "1",
+                "resist": "0",
+                "accuracy": "15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Light",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Lance",
+                "weapon_rank": "All",
+                "damage": "-1",
+                "resist": "0",
+                "accuracy": "-15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Dark",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "Espadita_2",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Knife",
+        "name": "Cuchillo",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [],
+        "disadvantage": [],
+        "icon_nid": "Image1_2",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Lance",
+        "name": "Lanza",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Sword",
+                "weapon_rank": "All",
+                "damage": "1",
+                "resist": "0",
+                "accuracy": "15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Dark",
+                "weapon_rank": "All",
+                "damage": 0,
+                "resist": 0,
+                "accuracy": 0,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Axe",
+                "weapon_rank": "All",
+                "damage": "-1",
+                "resist": "0",
+                "accuracy": "-15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Fire",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Thunder",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Wind",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "Lanza",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Axe",
+        "name": "Hacha",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Lance",
+                "weapon_rank": "All",
+                "damage": "1",
+                "resist": "0",
+                "accuracy": "15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Fire",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Thunder",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Wind",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Sword",
+                "weapon_rank": "All",
+                "damage": "-1",
+                "resist": "0",
+                "accuracy": "-15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Light",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "Hachita",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Bow",
+        "name": "Arco",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Light",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Dark",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Fire",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Thunder",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Wind",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "arquito",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "MagicStaff",
+        "name": "Bast\u00f3n",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [],
+        "disadvantage": [],
+        "icon_nid": "Bastoncito er",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Light",
+        "name": "Luz",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Dark",
+                "weapon_rank": "All",
+                "damage": "1",
+                "resist": "0",
+                "accuracy": "15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Axe",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Sword",
+                "weapon_rank": "All",
+                "damage": "-1",
+                "resist": "0",
+                "accuracy": "-15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Fire",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Thunder",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Wind",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "Lucecita",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Dark",
+        "name": "Oscuridad",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Sword",
+                "weapon_rank": "All",
+                "damage": "1",
+                "resist": "0",
+                "accuracy": "15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Fire",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Thunder",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Wind",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Light",
+                "weapon_rank": "All",
+                "damage": "-1",
+                "resist": "0",
+                "accuracy": "-15",
+                "avoid": "0",
+                "crit": "0",
+                "dodge": "0",
+                "attack_speed": "0",
+                "defense_speed": "0"
+            },
+            {
+                "weapon_type": "Lance",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "Verdadero_1",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Fire",
+        "name": "Fuego",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Wind",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Light",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Lance",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Thunder",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Dark",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Axe",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "Fuegito_2",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Default",
+        "name": "Consumable",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [],
+        "disadvantage": [],
+        "icon_nid": "wexp_icons",
+        "icon_index": [
+            0,
+            8
+        ]
+    },
+    {
+        "nid": "Thunder",
+        "name": "Trueno",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Fire",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Light",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Lance",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Dark",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Wind",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Axe",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "Trueno_2",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Wind",
+        "name": "Viento",
+        "force_melee_anim": false,
+        "hide_from_display": false,
+        "rank_bonus": [],
+        "advantage": [
+            {
+                "weapon_type": "Thunder",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Light",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Lance",
+                "weapon_rank": "All",
+                "damage": 1,
+                "resist": 0,
+                "accuracy": 15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "disadvantage": [
+            {
+                "weapon_type": "Fire",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Dark",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "weapon_type": "Sword",
+                "weapon_rank": "All",
+                "damage": -1,
+                "resist": 0,
+                "accuracy": -15,
+                "avoid": 0,
+                "crit": 0,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            }
+        ],
+        "icon_nid": "VIento_1",
+        "icon_index": [
+            0,
+            0
+        ]
+    }
+]

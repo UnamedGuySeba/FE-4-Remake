@@ -1,0 +1,247 @@
+[
+    {
+        "nid": "Dalvin",
+        "name": "Dalvin",
+        "title": "Dalvin",
+        "category": "Personajes",
+        "text": "Un joven espadachin, el cual fue criado junto a su hermana Creidne, sus compa\u00f1eros Sc\u00e1thach, Larcei, Deimne, Lester, Lana, Muirne, Diarmud, Tristan y Seliph bajo la protecci\u00f3n de Shannan y Oifey. Un experto usando espadas, y tiende a preocuparse mucho por su hermana."
+    },
+    {
+        "nid": "Creidne",
+        "name": "Creidne",
+        "title": "Creidne",
+        "category": "Personajes",
+        "text": "Una joven aguerrida, hermana de Dalvin. Ha vivido bajo la protecci\u00f3n de Shannan durante toda su vida, lo cual ha creado una gran admiraci\u00f3n hacia \u00e9l. Tiene un desprecio a los hombres, aunque por todo lo que han hecho, esta justificado."
+    },
+    {
+        "nid": "Muirne",
+        "name": "Muirne",
+        "title": "Muirne",
+        "category": "Personajes",
+        "text": "Una joven sacerdotista de Tiarnong,\nhermana de Deimne. Plebeya de\nnacimiento, se ha visto acorralada por\nuna baja autoestima al salir\ndel lugar donde se crio. Aun as\u00ed, trata\nde ayudar a los que puede."
+    },
+    {
+        "nid": "Javier",
+        "name": "Javier",
+        "title": "Javier",
+        "category": "Personajes",
+        "text": "Un simple estudiante de Leonard, el Alabardero de la Muerte. Conocido por ser un gran admirador del emperador y de los hijos de este, Julia y Julius. A\u00f1os: 19 a\u00f1os."
+    },
+    {
+        "nid": "Marina",
+        "name": "Marina",
+        "title": "Marina",
+        "category": "Personajes",
+        "text": "Una noble de Grannvale, pero sin sangre Santa, por lo que se considera una de inferior rango. Ella es una joven algo egocentrica con los que conoce y avariciosa debido a su poca acomodada situaci\u00f3n que pasa. Su familia tampoco destaca por ser de buena reputaci\u00f3n. A\u00f1os: 23 a\u00f1os."
+    },
+    {
+        "nid": "Aisha",
+        "name": "Aisha",
+        "title": "Aisha",
+        "category": "Personajes",
+        "text": "Una plebeya nacida de Silesse nacida de la Guerra Santa. Debido a los conflictos y la nula prescencia del rey, es que varios viven en la pobreza y ella no es la excepci\u00f3n. Trabajo como mucama durante un tiempo, pero luego se fue a Grannvale para mejorar su proeficiencia en la magia y obtener dinero. A\u00f1os: 25 a\u00f1os."
+    },
+    {
+        "nid": "Ryan",
+        "name": "Ryan",
+        "title": "Ryan",
+        "category": "Personajes",
+        "text": "Un chico astuto y audaz, el cual aun se desconoce si es siquiera humano o una sombra. Verdaderamente contiene un poder magico sorprendente y es todo un negociador hasta con los m\u00e1s astutos. A\u00f1os:??"
+    },
+    {
+        "nid": "Ariana",
+        "name": "Ariana",
+        "title": "Ariana",
+        "category": "Personajes",
+        "text": "Una chica crecida en Silesse y aprendiz para ser una jinete pegaso. Sin conocer mucho su pasado, se comenta que no se lleva bien con su padre, por lo que nunca lo menciona a\u00fan si le preguntan de \u00e9l. A\u00f1os: 18 a\u00f1os."
+    },
+    {
+        "nid": "Deen",
+        "name": "Deen",
+        "title": "Deen",
+        "category": "Personajes",
+        "text": "El hermano mayor de Marina, un erudito el cual solo se interesa en el conocimiento absoluto a\u00fan si es que eso implicase estar solo durante gran parte de su vida. Pero eso no hace que deje de ser muy sobreprotector con su hermana, pese a que no lo demuestre al publico. A\u00f1os: 26 a\u00f1os."
+    },
+    {
+        "nid": "Liam",
+        "name": "Liam",
+        "title": "Liam",
+        "category": "Personajes",
+        "text": "Un hombre cansado, \"amigo\" de Javier. Es un malhumorado que no tendra piedad en siquiera atacar a un ni\u00f1o o a un inocente si pudiese. Es callado, pero bastante agresivo con sus palabras. A\u00f1os: 30 a\u00f1os."
+    },
+    {
+        "nid": "Samarie",
+        "name": "Samarie",
+        "title": "Samarie",
+        "category": "Personajes",
+        "text": "Una mercenaria de un lejano pueblo que ya no existe. Debido a su bonita apariencia es que varios comerciantes y nobles le han propuesto matrimonio, pese a que ella se negara rotundamente cada vez que lo hac\u00edan. A\u00f1os: 34"
+    },
+    {
+        "nid": "Juana",
+        "name": "Juana",
+        "title": "Juana",
+        "category": "Personajes",
+        "text": "Una maga oscura, seguidora del culto de Loptous. Desde la corta edad ha sido instruida en el m\u00e1s sumo cuidado de las macabras y tenebrosas costumbres y ritos, aunque no le ha afectado en nada, sorpresivamente, por lo que se apoda \"hija de Gair\". Tiene una obsesi\u00f3n por el general Leonard, el cual seg\u00fan ella dice, le propuso matrimonio desde que ten\u00eda 4 a\u00f1os. A\u00f1os: 14"
+    },
+    {
+        "nid": "Jeanne",
+        "name": "Jeanne",
+        "title": "Jeanne",
+        "category": "Personajes",
+        "text": "Una joven nacida desde una cuna noble, la cual paso una parte de su ni\u00f1ez en la nobleza hasta que fue destruida y posteriormente destituida. Quedandose sin nada, se hizo amiga de Samarie y Marina, dos chicas las cuales se crio cuando perdio todo lo que ten\u00eda. A\u00f1os: 25"
+    },
+    {
+        "nid": "Damari",
+        "name": "Damari",
+        "title": "Damari",
+        "category": "Personajes",
+        "text": "Una extra\u00f1a mujer la cual habita de Rados. Hasta los habitantes mismos desconocen su mismo origen de donde vino, mas no rechazan la ayuda que esta les ha proporcionado durante los a\u00f1os venideros... A\u00f1os: 24"
+    },
+    {
+        "nid": "Acoranazado",
+        "name": "Caballero",
+        "title": "Caballero",
+        "category": "Clases",
+        "text": "Una clase la cual se caracteriza por sus altas defensas ante cualquier golpe fisico. Los acoranazados son unidades casi fundamentales en los castillos, puestos a que ellos son los primeros en la fila antes que cualquier soldado. Sin embargo, sufren por una baja resistencia a la magia y una baja velocidad.\nPV: 27/80%             Fuerza: 5/40%             Magia: 0/0%             Habilidad: 3/30%             Velocidad: 1/15%             Defensa: 9/28%             Resistencia: 1/20%             Constituci\u00f3n: 13/0%             Movimiento: 4             Suerte: 0/25%             Promociona a: General\nEstrategia: Los caballeros son una clase la cual aguanta da\u00f1os fisicos, mas no magicos, de los cuales son muy vulnerables. Una unidad magica con la suficiente defensa para aguantar los golpes o una evasi\u00f3n alta para esquivar sus ataques ser\u00e1 suficiente para despacharlo."
+    },
+    {
+        "nid": "Mirmidon",
+        "name": "Mirmidon",
+        "title": "Mirmidones, Isaac",
+        "category": "Clases",
+        "text": "Una clase unica en cuanto respecta. Varios de ellos provinene de Isaac, aunque eso no implica que algunos lugares tengan sus ases. Estos destacan en la manera unica de acertar al golpear y de realizar ataques mortales. Pero su mayor debilidad son sus bajas defensas, las cuales pueden impactar en su utilidad.\nPV: 21/70%             Fuerza: 5/35%             Magia: 2/17%             Habilidad: 9/40%             Velocidad: 11/40%             Defensa: 3/15%             Resistencia: 1/20%             Constituci\u00f3n: 8/0%             Movimiento: 5             Suerte: 5/30%             Promociona a: Espadachin/a\nEstrategia: Los mirmidones son aguiles como un aguila y pueden atacar mortalmente a unidades magicas lentas o usuarios de hacha. Sin embargo, se ver\u00e1n frenados por las armas pesadas, las cuales les pesa, y contra los enemigos con una defensa formidable o/y una habilidad considerable, que los aplastaran cuando tenga la oportunidad."
+    },
+    {
+        "nid": "Mercenario",
+        "name": "Mercenario",
+        "title": "Mercenario",
+        "category": "Clases",
+        "text": "Mercenarios que por un pan que les den te asesinaran a cualquiera. Sin importar de que lugar son, se caracterizan por su ambici\u00f3n al dinero y poca actitud ante los jefes desagradecidos. Tienen unas fuerzas y defensas promedios, junto a una agilidad promedia.\nPV: 25/80%             Fuerza: 7/40%             Magia: 2/20%             Habilidad: 8/40%             Velocidad: 9/32%             Defensa: 4/25%             Resistencia: 1/20%             Constituci\u00f3n: 9/0%             Movimiento: 5             Suerte: 3/30%             Promociona a: Heroe\nEstrategia: Los mercenarios carecen de debilidades, mas lo hacen igualmente con sus fortalezas, lo cual las hace unidades que una unidad con suficiente velocidad y defensa se los pueda despachar."
+    },
+    {
+        "nid": "Ladron",
+        "name": "Ladron",
+        "title": "Ladron",
+        "category": "Clases",
+        "text": "Ladronzuelos que se dedican toda su vida a robar. No tienen un proposito m\u00e1s que obtener ganancias de los m\u00e1s necesitados. Pueden abrir puertas con un ganzuas y robar a sus enemigos.\nPV: 16/50%             Fuerza: 3/5%             Magia: 3/5%             Habilidad: 1/45%             Velocidad: 9/40%             Defensa: 2/20%             Resistencia: 0/20%             Constituci\u00f3n: 6/0%             Movimiento: 6             Suerte: 0/40%             Promociona a: Aesino o Picaro\nEstrategia: Los ladrones pueden usar dagas las cuales, pese a ser debiles, son bastante mortales si realizan un ataque critico, mas es casi improbable que mate a alguien que no sea un mago o un ladr\u00f3n. Una unidad con buenas defensas deber\u00eda ser suficiente, adem\u00e1s de una velocidad buena para evitar que le roben."
+    },
+    {
+        "nid": "Arquero",
+        "name": "Arquero",
+        "title": "Arquero, Yngvi",
+        "category": "Clases",
+        "text": "Arqueros que han dedicado su vida al arco. Son bastante precisos y agiles, permitiendoles atacar rapidamente sin ser vistos. Sin embargo, su pobre ataque le impide realizar un da\u00f1o decente, por lo que una unidad dura sera suficiente. Provienen de Yngvi gran parte de ellos, aunque en los pueblos ya hay m\u00e1s que suficientes arqueros.\nPV: 23/70%             Fuerza: 6/35%             Magia: 0/0%             Habilidad: 7/40%             Velocidad: 8/32%             Defensa: 5/15%             Resistencia: 2/20%             Constituci\u00f3n: 7/0%             Movimiento: 5             Suerte: 0/40%             Promociona a: Tirador"
+    },
+    {
+        "nid": "Cazador",
+        "name": "Cazador",
+        "title": "Cazador",
+        "category": "Clases",
+        "text": "Cazadores los cuales habitan en aldeas. Son comunes para la caza de animales y no tanto para combatir, mas no significa que demuestren debilidad cuando les toca salir a luchar, siendo mucho m\u00e1s agiles y fuertes que los arqueros, pero m\u00e1s fragiles al mismo tiempo.\nPV: 26/80%             Fuerza: 8/40%             Magia: 0/0%             Habilidad: 4/35%             Velocidad: 8/32%             Defensa: 3/10%             Resistencia: 1/15%             Constituci\u00f3n: 6/0%             Movimiento: 6             Suerte: 0/35%             Promociona a: Nomada\nEstrategia: Los cazadores son formidablemente rapidos y fuertes a la vez, sin embargo, embestirlos usando magia de fuego, trueno o viento pueda ser una idea formidable por su baja resistencia."
+    },
+    {
+        "nid": "Monje",
+        "name": "Monje ",
+        "title": "Monje",
+        "category": "Clases",
+        "text": "Los monjes son magos que han adoptado un tipo de vida austera y fiel a las ense\u00f1anzas de Naga. Debido a esto, es que su lugar de origen en si es incierto, pero es bastante com\u00fan encontrarlos peregrinando por todas partes.\nPV: 18/50%             Fuerza: 0/0%             Magia: 4/30%             Habilidad: 3/35%             Velocidad: 5/32%             Defensa: 2/8%             Resistencia: 5/40%             Constituci\u00f3n: 6/0%             Movimiento: 5             Suerte: 0/45%             Promociona a: Obispo\nEstrategia: Los monjes son unidades rapidas y precisas, adem\u00e1s de poder aguantar una buena cantidad de da\u00f1os magicos gracias a su alta resistencia. Sin embargo, es eso mismo por lo que descuidan lo m\u00e1s importante, la defensa. Una unidad precisa y con suficiente fuerza/magia deber\u00eda poder despacharsela en unos segundos."
+    },
+    {
+        "nid": "Mago",
+        "name": "Mago ",
+        "title": "Mago",
+        "category": "Clases",
+        "text": "Magos que estudian todo tipo de magias, pero no destacan en ninguna. Los magos son comunes en diversas regiones debido a su utilidad para atacar a distancia y cuerpo a cuerpo, aunque son muy fragiles lamentablemente.\nPV: 16/55%             Fuerza: 0/0%             Magia: 3/55%             Habilidad: 5/40%             Velocidad: 5/35%             Defensa: 4/5%             Resistencia: 4/40%             Constituci\u00f3n: 5/0%             Movimiento: 5             Suerte: 0/20%             Promociona a: Caballero mago\nEstrategia: Los magos en general son unidades magicas promedio, lo cual les juega en su contra, especialmente con unidades que destacan en habilidad, velocidad o resistencia. Adem\u00e1s, no destacan en tener una magia de alto rango, haciendolos algo debiles en ese sentido."
+    },
+    {
+        "nid": "Maga_roja",
+        "name": "M. de fuego",
+        "title": "Mago de fuego, Velthomer",
+        "category": "Clases",
+        "text": "Una rama de los magos, estos dedican una gran parte de sus estudios al uso de la magia de fuego. Son en su mayoria de la casa Velthomer, aunque es normal encontrarse con magos rojos por el mundo. Son conocidos por su inteligencia alta y poco sentido del humor, junto a ser muy orgullosos.\nPV: 16/55%             Fuerza: 0/0%             Magia: 5/55%             Habilidad: 5/40%             Velocidad: 3/35%             Defensa: 3/5%             Resistencia: 4/40%             Constituci\u00f3n: 5/0%             Movimiento: 5             Suerte: 0/20%             Promociona a: Luchador Mago\nEstrategia: Los magos rojos pese a tener una alta magia y resistencia alta, son muy fragiles y facilmente caen ante unidades que son veloces o tienen una vitalidad respetable para poder aguantar su magia."
+    },
+    {
+        "nid": "Maga_verde",
+        "name": "M. de viento",
+        "title": "Mago de viento, Silesse",
+        "category": "Clases",
+        "text": "Magos que se caracterizan por el uso de la magia de viento en su totalidad. Debido a los frios climas en esa regi\u00f3n es que estos pueden practicarlas hasta dominarlas al completo, siendo que mayormente sus ases estan en Silesse. Son conocidos por su belleza y agilidad a la hora de combatir.\nPV: 16/55%             Fuerza: 0/0%             Magia: 2/55%             Habilidad: 5/40%             Velocidad: 8/35%             Defensa: 3/5%             Resistencia: 4/40%             Constituci\u00f3n: 5/0%             Movimiento: 5             Suerte: 0/20%             Promociona a: Luchador Mago\nEstrategia: Los magos verdes son los magos m\u00e1s rapidos que hay y que te puedes enfrentar. Sin embargo, son tambi\u00e9n los m\u00e1s faciles de emboscar si es que tienes una unidad con una resistencia alta, ya que su poca magia y sus tomos con relativa debilidad en poder les juegan bastante en contra pese a que sean expertos en hacer dobles golpes."
+    },
+    {
+        "nid": "Mago_de_trueno",
+        "name": "M. de trueno",
+        "title": "Mago de trueno, Friege",
+        "category": "Clases",
+        "text": "Magos que se categorizan por tener una versatilidad en el uso completo de la magia de trueno. Estos se encuentran en Friege especificamente, pero igual se ven ases en otras partes del mundo. Son conocidos por ser solitarios y buscar la sabidur\u00eda.\nPV: 16/55%             Fuerza: 0/0%             Magia: 3/55%             Habilidad: 7/40%             Velocidad: 5/35%             Defensa: 3/5%             Resistencia: 4/40%             Constituci\u00f3n: 5/0%             Movimiento: 5             Suerte: 0/20%             Promociona a: Luchador Mago\nEstrategia: Los magos de trueno son en general los m\u00e1s medios de magos, pero igual tienen una seria debilidad en su habilidad ya que sus tomos carecen de una precisi\u00f3n decente. Unidades veloces podr\u00edan encargarse de ellos facilmente, aunque igual lo podr\u00edan hacer unidades que ataquen en rango 1-2 para evitar molestias."
+    },
+    {
+        "nid": "Chaman",
+        "name": "Chaman",
+        "title": "Chaman",
+        "category": "Clases",
+        "text": "Magos los cuales dedicaron gran parte de su vida y energ\u00eda al estudio de artes oscuras, por lo que quedaron bastante debilitados fisicamente. Aunque a ellos mayormente se les asocia con los cultos Loptyrianos, varios de ellos no tienen ninguna afiliaci\u00f3n a tales actos, e incluso varios rechazan el uso de sacrificios para fines mayores.\nPV: 18/50%             Fuerza: 0/0%             Magia: 6/50%             Habilidad: 5/32%             Velocidad: 5/30%             Defensa: 4/10%             Resistencia: 6/40%             Constituci\u00f3n: 7/0%             Movimiento: 5             Suerte: 5/20%             Promociona a: Druida\nEstrategia: Los magos oscuros son bastante habilidosos en infectar a tus unidades con estados negativos con tomos relativamente fuertes y cuya precisi\u00f3n no es de burlarse. Sin embargo, carecen de una velocidad y habilidad altas, por lo que con una alta evasi\u00f3n y resistencia ser\u00e1n pan comido."
+    },
+    {
+        "nid": "Luchador",
+        "name": "Luchador",
+        "title": "Luchador",
+        "category": "Clases",
+        "text": "Hombres/mujeres que se caracterizan por su gran fuerza a la hora de usar las hachas, que de por si son pesadas. Son muy frecuentes entre los pueblos encontrarte con una gran cantidad de estos de acuerdo a como funcione la administrinaci\u00f3n de recursos, en especial con la tala de arboles para la construcci\u00f3n de nuevas casas y la supervivencia.\nPV: 25/85%             Fuerza: 7/55%             Magia: 0/0%             Habilidad: 4/35%             Velocidad: 6/30%             Defensa: 4/15%             Resistencia: 0/15%             Constituci\u00f3n: 11/0%             Movimiento: 5             Suerte: 0/15%             Promociona a: Guerrero\nEstrategia: Siendo esta la clase la cual se caracteriza por una alta fuerza, igual se conoce por una baja habilidad, lo cual hace sus golpes fuertes, pero muy imprecisos. Las unidades con alta evasi\u00f3n y habilidad y ventaja en terreno ser\u00e1n las m\u00e1s aptas para derrotarlo, puesto a que ellos tampoco tienen una alta evasi\u00f3n."
+    },
+    {
+        "nid": "Caballera_Pegaso",
+        "name": "C. Pegaso",
+        "title": "C. Pegaso, Silesse",
+        "category": "Clases",
+        "text": "Mujeres que se especializan en el uso de diversas armas, aunque van por categorias, las que usan espadas, otras lanzas, otras hachas, mientras que las m\u00e1s tradicionales usan espadas y lanzas. Se sabe que varias provienen de Silesse debido a los climas que las favorecen bastante. Son debiles ante las flechas y la magia de viento.\nPV: 19/65%             Fuerza: 5/35%             Magia: 2/17%             Habilidad: 7/40%             Velocidad: 10/40%             Defensa: 5/12%             Resistencia: 4/35%             Constituci\u00f3n: 5/0%             Movimiento: 7             Suerte: 0/35%             Promociona a: Auriga\nEstrategia: Los jinetes pegasos son unidades bastante agiles y con una resistencia bastante alta para una clase fisica, sin embargo, tienen una mediocre defensa y una notable baja fuerza y PV, adem\u00e1s de contar su debilidad con flechas y magia de viento. Un arquero con alta habilidad es suficiente contra ellas."
+    },
+    {
+        "nid": "Caballero",
+        "name": "Caballero",
+        "title": "Caballero, Augustria",
+        "category": "Clases",
+        "text": "Los caballeros son jinetes que han pasado bastante tiempo dominando el uso de la espada y la lanza con su fiel amigo, el caballo. Destacan en Augustria por su mayor cantidad de jinetes que habitan ah\u00ed, especialmente principiantes y expertos en eso.\nPV: 25/75%             Fuerza: 7/35%             Magia: 2/17%             Habilidad: 5/40%             Velocidad: 7/28%             Defensa: 6/15%             Resistencia: 1/15%             Constituci\u00f3n: 9/0%             Movimiento: 7             Suerte: 3/30%             Promociona a: Palad\u00edn\nEstrategia: Los caballeros son unidades bastante buenas, especializadas en el movimiento y con defensas bastante altas. Sin embargo, tienen una debilidad, siendo las armas efectivas contra ellos y su baja resistencia, lo cual los hace fragiles ante ataques magicos enemigos."
+    },
+    {
+        "nid": "Caballero_espada",
+        "name": "C. espada",
+        "title": "C. espada",
+        "category": "Clases",
+        "text": "Jinetes que usan espada por todo el mundo. Son en su mayoria mercenarios y gente que empieza a ser caballero. Es poco com\u00fan verlo entre los nobles o gente de renombre.\nPV: 20/75%             Fuerza: 5/35%             Magia: 2/17%             Habilidad: 3/40%             Velocidad: 5/28%             Defensa: 6/15%             Resistencia: 0/15%             Constituci\u00f3n: 9/0%             Movimiento: 7             Suerte: 0/30%             Promociona a: Guardabosques.\nEstrategia: Los jinetes espada son rapidos y capaces de impedir que le causes dobles golpes debido a usar armas ligeras. Sin embargo, son est\u00e1s mismas las cuales les reducen su da\u00f1o hecho al enemigo, por lo que una unidad con alta defensa y habilidad los podr\u00eda aguantar."
+    },
+    {
+        "nid": "Caballero_hacha",
+        "name": "C. hacha",
+        "title": "C. hacha, Dozel",
+        "category": "Clases",
+        "text": "Jinetes los cuales destacan por el uso de la hacha a caballo. Son muy conocidos en Dozel, su ciudad natal. Sus fuertes y certeros golpes los hacen un peligro entre varios enemigos.\nPV: 20/75%             Fuerza: 5/35%             Magia: 2/17%             Habilidad: 3/40%             Velocidad: 5/28%             Defensa: 6/15%             Resistencia: 0/15%             Constituci\u00f3n: 9/0%             Movimiento: 7             Suerte: 0/30%             Promociona a: Gran Caballero.\nEstrategia: Los jinetes hacha son duros de roer y fuertes al golpear, causando da\u00f1os altos a quien se le cruce. Pero carecen de resistencia alta, lo que provoca que varios magos rapidos  y puros en magia los destrocen."
+    },
+    {
+        "nid": "Caballero_lanza",
+        "name": "C. lanza",
+        "title": "C. lanza, Leonster",
+        "category": "Clases",
+        "text": "Jinetes que tienen de arma predominante la lanza. Son populares en Leonster, donde se les considera bastante utiles y caso indispensables ante un ataque. Varios caballeros iniciantes han pasado por esta clase antes de poder ascender.\nPV: 20/75%             Fuerza: 5/35%             Magia: 2/17%             Habilidad: 3/40%             Velocidad: 5/28%             Defensa: 6/15%             Resistencia: 0/15%             Constituci\u00f3n: 9/0%             Movimiento: 7             Suerte: 0/30%             Promociona a: Caballero Duque."
+    },
+    {
+        "nid": "Joseph",
+        "name": "Joseph",
+        "title": "Joseph",
+        "category": "Personajes",
+        "text": "Un pirata el cual desde ni\u00f1o ha viajado de mar en mar, por lo que conoce el mar como la palma de su mano. Se dice que en un momento de su vida, ha estado aterrorizando el pueblo de Damari con sus corsarios, pero ha dejado esa vida para volverse marino. A\u00f1os: 30"
+    },
+    {
+        "nid": "Harold",
+        "name": "Harold",
+        "title": "Harold",
+        "category": "Personajes",
+        "text": "Un chiquillo el cual le encanta saquear y robar a los m\u00e1s nobles y que visten de manera elegante. Pese a que dice conocer a Patty y Daisy, ninguna de las dos la recuerda, lo cual resulta algo extra\u00f1o. A\u00f1os: 12-13 a\u00f1os."
+    },
+    {
+        "nid": "Derio",
+        "name": "Derio",
+        "title": "Derio",
+        "category": "Personajes",
+        "text": "Un hombre de mediana edad el cual se tuvo que volver mercenario tras las pocas ganancias que obtenian los campesinos por culpa de los impuestos de Isaac. Tiene una familia ah\u00ed y una madre enferma. A\u00f1os: 35 a\u00f1os."
+    }
+]

@@ -1,0 +1,48 @@
+[
+    {
+        "nid": "Engine_Usado",
+        "sub_nid": "Useful tools",
+        "credit_type": "List",
+        "category": "Engine Usado",
+        "icon_index": [],
+        "contrib": [
+            [
+                "rainlash",
+                "Lex Talionis Game Engine"
+            ],
+            [
+                "Klokinator",
+                "Fire Emblem Graphics Repository"
+            ]
+        ]
+    },
+    {
+        "nid": "Creador",
+        "sub_nid": "Creador",
+        "credit_type": "List",
+        "category": "Creador",
+        "icon_index": [],
+        "contrib": [
+            [
+                "Sebasti\u00e1n JHV",
+                "Creador del juego"
+            ],
+            [
+                "MetalZero",
+                "Canal del FE4"
+            ],
+            [
+                "Dragston Dev\n",
+                "Musica Remasterizada"
+            ],
+            [
+                "Reiri",
+                "Opini\u00f3n de Musica Remasterizada"
+            ],
+            [
+                "LittleKyng",
+                "Por los portraits de ciertos personajes"
+            ]
+        ]
+    }
+]

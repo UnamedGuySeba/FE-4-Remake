@@ -1,0 +1,166 @@
+[
+    {
+        "nid": "MercenaryHiringList",
+        "dtype": "list",
+        "svalue": "",
+        "kvvalue": [],
+        "oattrs": [
+            "nid",
+            "Class",
+            "Name",
+            "cost",
+            "Description"
+        ],
+        "lovalue": []
+    },
+    {
+        "nid": "Clase_Noble",
+        "dtype": "list",
+        "svalue": "",
+        "kvvalue": [],
+        "oattrs": [
+            "nid",
+            "Name"
+        ],
+        "lovalue": [
+            {
+                "nid": "Mage",
+                "Name": "Mago",
+                "name": ""
+            },
+            {
+                "nid": "Mage_2",
+                "Name": "Mago de fuego",
+                "name": ""
+            },
+            {
+                "nid": "Mage_3",
+                "Name": "Mago de trueno"
+            },
+            {
+                "nid": "Mage_4",
+                "Name": "Mago de viento"
+            },
+            {
+                "nid": "Monk",
+                "Name": "Monje"
+            },
+            {
+                "nid": "Shaman",
+                "Name": "Chaman"
+            },
+            {
+                "nid": "Troubadour_1",
+                "Name": "Trobador"
+            }
+        ]
+    },
+    {
+        "nid": "Clase_Plebeyo",
+        "dtype": "list",
+        "svalue": "",
+        "kvvalue": [],
+        "oattrs": [
+            "nid",
+            "Name"
+        ],
+        "lovalue": [
+            {
+                "nid": "Mirmidon",
+                "Name": "Mirmidon",
+                "name": ""
+            },
+            {
+                "nid": "Mercenario",
+                "Name": "Mercenario",
+                "name": ""
+            },
+            {
+                "nid": "Caballero",
+                "Name": "Caballero"
+            },
+            {
+                "nid": "Caballero_espada",
+                "Name": "Cab. Espada"
+            },
+            {
+                "nid": "Caballero_Lanza",
+                "Name": "Cab. Lanza"
+            },
+            {
+                "nid": "Caballero_Hacha",
+                "Name": "Cab. Hacha"
+            },
+            {
+                "nid": "Caballero_arco",
+                "Name": "Cab. Arco"
+            },
+            {
+                "nid": "Soldier",
+                "Name": "Soldado"
+            },
+            {
+                "nid": "Archer",
+                "Name": "Arquero"
+            },
+            {
+                "nid": "Cazador",
+                "Name": "Cazador"
+            },
+            {
+                "nid": "Acoranazado",
+                "Name": "Aco. Espada"
+            },
+            {
+                "nid": "Acoranazado_1",
+                "Name": "Aco. Lanza"
+            },
+            {
+                "nid": "Acoranazado_2",
+                "Name": "Aco. Hacha"
+            },
+            {
+                "nid": "Acoranazado_3",
+                "Name": "Aco. Arco"
+            },
+            {
+                "nid": "Thief",
+                "Name": "Ladr\u00f3n"
+            },
+            {
+                "nid": "Fighter",
+                "Name": "Luchador"
+            },
+            {
+                "nid": "Brigand",
+                "Name": "Bandido"
+            },
+            {
+                "nid": "Pirate",
+                "Name": "Pirata"
+            }
+        ]
+    },
+    {
+        "nid": "Clase_Noble_Mujer",
+        "dtype": "list",
+        "svalue": "",
+        "kvvalue": [],
+        "oattrs": [
+            "nid",
+            "Name"
+        ],
+        "lovalue": [
+            {
+                "nid": "Mercenary",
+                "Name": "",
+                "name": ""
+            },
+            {
+                "nid": "Key",
+                "Name": "",
+                "name": ""
+            }
+        ]
+    }
+]

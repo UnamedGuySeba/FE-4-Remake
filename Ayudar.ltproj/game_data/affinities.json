@@ -1,0 +1,460 @@
+[
+    {
+        "nid": "None",
+        "name": "None",
+        "desc": "No affinity",
+        "bonus": [],
+        "icon_nid": "",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Fire",
+        "name": "Fuego",
+        "desc": "Aumenta el da\u00f1o, acierto, evasi\u00f3n y critico y evasi\u00f3n critica.",
+        "bonus": [
+            {
+                "support_rank": "D",
+                "damage": 0.5,
+                "resist": 0,
+                "accuracy": 2.5,
+                "avoid": 2.5,
+                "crit": 2.5,
+                "dodge": 0,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "support_rank": "C",
+                "damage": 1.0,
+                "resist": 0.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "damage": 1.5,
+                "resist": 0.0,
+                "accuracy": 7.5,
+                "avoid": 7.5,
+                "crit": 7.5,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "damage": 2.0,
+                "resist": 0.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "damage": 2.5,
+                "resist": 0.0,
+                "accuracy": 12.5,
+                "avoid": 12.5,
+                "crit": 12.5,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ],
+        "icon_nid": "Affinity",
+        "icon_index": [
+            0,
+            4
+        ]
+    },
+    {
+        "nid": "Thunder",
+        "name": "Trueno",
+        "desc": "Aumenta el da\u00f1o, acierto, evasi\u00f3n y critico y evasi\u00f3n critica.",
+        "bonus": [
+            {
+                "support_rank": "D",
+                "damage": 0.0,
+                "resist": 0.5,
+                "accuracy": 0.0,
+                "avoid": 2.5,
+                "crit": 2.5,
+                "dodge": 2.5,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "support_rank": "C",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 0.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "damage": 0.0,
+                "resist": 1.5,
+                "accuracy": 0.0,
+                "avoid": 7.5,
+                "crit": 7.5,
+                "dodge": 7.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "damage": 0.0,
+                "resist": 2.0,
+                "accuracy": 0.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 10.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "damage": 0.0,
+                "resist": 2.5,
+                "accuracy": 0.0,
+                "avoid": 12.5,
+                "crit": 12.5,
+                "dodge": 12.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ],
+        "icon_nid": "Affinity",
+        "icon_index": [
+            0,
+            0
+        ]
+    },
+    {
+        "nid": "Wind",
+        "name": "Wind",
+        "desc": "Aumenta el da\u00f1o, acierto, evasi\u00f3n y critico y evasi\u00f3n critica.",
+        "bonus": [
+            {
+                "support_rank": "D",
+                "damage": 0.5,
+                "resist": 0,
+                "accuracy": 2.5,
+                "avoid": 0.0,
+                "crit": 2.5,
+                "dodge": 2.5,
+                "attack_speed": 0,
+                "defense_speed": 0
+            },
+            {
+                "support_rank": "C",
+                "damage": 1.0,
+                "resist": 0.0,
+                "accuracy": 5.0,
+                "avoid": 0.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "damage": 1.5,
+                "resist": 0.0,
+                "accuracy": 7.5,
+                "avoid": 0.0,
+                "crit": 7.5,
+                "dodge": 7.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "damage": 2.0,
+                "resist": 0.0,
+                "accuracy": 10.0,
+                "avoid": 0.0,
+                "crit": 10.0,
+                "dodge": 10.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "damage": 2.5,
+                "resist": 0.0,
+                "accuracy": 12.5,
+                "avoid": 0.0,
+                "crit": 12.5,
+                "dodge": 12.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ],
+        "icon_nid": "Affinity",
+        "icon_index": [
+            0,
+            7
+        ]
+    },
+    {
+        "nid": "Ice",
+        "name": "Ice",
+        "desc": "Aumenta el da\u00f1o, acierto, evasi\u00f3n y critico y evasi\u00f3n critica.",
+        "bonus": [
+            {
+                "support_rank": "D",
+                "damage": 0.0,
+                "resist": 0.5,
+                "accuracy": 2.5,
+                "avoid": 2.5,
+                "crit": 0.0,
+                "dodge": 2.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 0.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "damage": 0.0,
+                "resist": 1.5,
+                "accuracy": 7.5,
+                "avoid": 7.5,
+                "crit": 0.0,
+                "dodge": 7.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "damage": 0.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 0.0,
+                "dodge": 10.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "damage": 0.0,
+                "resist": 2.5,
+                "accuracy": 12.5,
+                "avoid": 12.5,
+                "crit": 0.0,
+                "dodge": 12.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ],
+        "icon_nid": "Affinity",
+        "icon_index": [
+            0,
+            5
+        ]
+    },
+    {
+        "nid": "Dark",
+        "name": "Dark",
+        "desc": "Aumenta el da\u00f1o, acierto, evasi\u00f3n y critico y evasi\u00f3n critica.",
+        "bonus": [
+            {
+                "support_rank": "D",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 2.5,
+                "avoid": 2.5,
+                "crit": 2.5,
+                "dodge": 2.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 7.5,
+                "avoid": 7.5,
+                "crit": 7.5,
+                "dodge": 7.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 10.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "D",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ],
+        "icon_nid": "Affinity",
+        "icon_index": [
+            0,
+            1
+        ]
+    },
+    {
+        "nid": "Light",
+        "name": "Luz",
+        "desc": "Aumenta el da\u00f1o, acierto, evasi\u00f3n y critico y evasi\u00f3n critica.",
+        "bonus": [
+            {
+                "support_rank": "D",
+                "damage": 0.5,
+                "resist": 0.5,
+                "accuracy": 2.5,
+                "avoid": 0.0,
+                "crit": 2.5,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 0.0,
+                "crit": 5.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "damage": 1.5,
+                "resist": 1.5,
+                "accuracy": 7.5,
+                "avoid": 0.0,
+                "crit": 7.5,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ],
+        "icon_nid": "Affinity",
+        "icon_index": [
+            0,
+            6
+        ]
+    },
+    {
+        "nid": "Anima",
+        "name": "Anima",
+        "desc": "Aumenta el da\u00f1o, acierto, evasi\u00f3n y critico y evasi\u00f3n critica.",
+        "bonus": [
+            {
+                "support_rank": "D",
+                "damage": 0.5,
+                "resist": 0.5,
+                "accuracy": 0.0,
+                "avoid": 2.5,
+                "crit": 0.0,
+                "dodge": 2.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 0.0,
+                "avoid": 5.0,
+                "crit": 0.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "damage": 1.5,
+                "resist": 1.5,
+                "accuracy": 0.0,
+                "avoid": 7.5,
+                "crit": 0.0,
+                "dodge": 7.5,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ],
+        "icon_nid": "Affinity",
+        "icon_index": [
+            0,
+            8
+        ]
+    }
+]

@@ -1,0 +1,6008 @@
+[
+    {
+        "nid": "Forest_1",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        15
+                    ],
+                    [
+                        "STR",
+                        10
+                    ],
+                    [
+                        "MAG",
+                        10
+                    ],
+                    [
+                        "SKL",
+                        10
+                    ],
+                    [
+                        "SPD",
+                        10
+                    ],
+                    [
+                        "LCK",
+                        10
+                    ],
+                    [
+                        "DEF",
+                        10
+                    ],
+                    [
+                        "RES",
+                        10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Santo_dios",
+        "name": "",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "TrueMiracle",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Balmung",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Scathach','Larcei'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        -5
+                    ],
+                    [
+                        "SPD",
+                        -10
+                    ],
+                    [
+                        "STR",
+                        -10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Tyring",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Leif', 'Oifey', 'Altena'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        -5
+                    ],
+                    [
+                        "SPD",
+                        -5
+                    ],
+                    [
+                        "STR",
+                        -10
+                    ],
+                    [
+                        "RES",
+                        -10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Mystletainn",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Diarmud', 'Nanna'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        -10
+                    ],
+                    [
+                        "RES",
+                        -5
+                    ],
+                    [
+                        "STR",
+                        -10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Gae",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Leif'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        -5
+                    ],
+                    [
+                        "DEF",
+                        -5
+                    ],
+                    [
+                        "STR",
+                        -10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Gugnir",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Javier', 'Kevin'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        -5
+                    ],
+                    [
+                        "SPD",
+                        -5
+                    ],
+                    [
+                        "STR",
+                        -10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Helswath",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Iucharba', 'Iuchar'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "RES",
+                        -5
+                    ],
+                    [
+                        "DEF",
+                        -10
+                    ],
+                    [
+                        "STR",
+                        -10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Yewfelle",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Lester'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SPD",
+                        -5
+                    ],
+                    [
+                        "STR",
+                        -10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Valflame",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Arthur', 'Tine'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "MAG",
+                        -5
+                    ],
+                    [
+                        "DEF",
+                        -5
+                    ],
+                    [
+                        "RES",
+                        -5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "No_santo_Mjolnir",
+        "name": "",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "unit.nid == 'Arthur','Tine'"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        -10
+                    ],
+                    [
+                        "SPD",
+                        -5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Canto",
+        "name": "Canto",
+        "desc": "Can move again after certain actions.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            1,
+            4
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "canto",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Fort",
+        "name": "Fort",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            1,
+            2
+        ],
+        "components": [
+            [
+                "regeneration",
+                0.2
+            ],
+            [
+                "avoid",
+                20
+            ],
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        3
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Throne",
+        "name": "Throne",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            1,
+            2
+        ],
+        "components": [
+            [
+                "regeneration",
+                0.10000000000000002
+            ],
+            [
+                "avoid",
+                30
+            ],
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        3
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Forest",
+        "name": "Forest",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "avoid",
+                20
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Mountain",
+        "name": "Mountain",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "avoid",
+                30
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Peak",
+        "name": "Peak",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "avoid",
+                40
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        2
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Avoid10",
+        "name": "Avoid10",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "avoid",
+                10
+            ]
+        ]
+    },
+    {
+        "nid": "NoAvoid",
+        "name": "NoAvoid",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "avoid",
+                -1000
+            ],
+            [
+                "crit_avoid",
+                1000
+            ]
+        ]
+    },
+    {
+        "nid": "Avoid5",
+        "name": "Avoid5",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "avoid",
+                5
+            ]
+        ]
+    },
+    {
+        "nid": "Flying",
+        "name": "Volar",
+        "desc": "Puede volar la unidad.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            3,
+            10
+        ],
+        "components": [
+            [
+                "ignore_terrain",
+                null
+            ],
+            [
+                "class_skill",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus",
+        "name": "Fuerza plus",
+        "desc": "Tu fuerza es importante para volverte un barbaro.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        1
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        18
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_1",
+        "name": "Fuerza plus",
+        "desc": "No necesitas tener una gran fuerza para ser un gran guerrero.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        -1
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        21
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_2",
+        "name": "Fuerza plus",
+        "desc": "Tu fuerza es importante para volverte un barbaro.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            1,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        2
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        15
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_3",
+        "name": "Fuerza plus",
+        "desc": "No necesitas tener una gran fuerza para ser un gran guerrero.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        -2
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        24
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_4",
+        "name": "Fuerza plus",
+        "desc": "Tu fuerza es importante para volverte un barbaro.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        3
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        12
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_5",
+        "name": "Fuerza plus",
+        "desc": "No necesitas tener una gran fuerza para ser un gran guerrero.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            10,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        -3
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        27
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_6",
+        "name": "Fuerza plus",
+        "desc": "Tu fuerza es importante para volverte un barbaro.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            3,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        4
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        9
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_7",
+        "name": "Fuerza plus",
+        "desc": "No necesitas tener una gran fuerza para ser un gran guerrero.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            11,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        -4
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        30
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_10",
+        "name": "Fuerza plus",
+        "desc": "Tu fuerza es importante para volverte un barbaro.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            11,
+            6
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        5
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        6
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_9",
+        "name": "Fuerza plus",
+        "desc": "No necesitas tener una gran fuerza para ser un gran guerrero.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        -5
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        33
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_8",
+        "name": "Fuerza plus",
+        "desc": "Tu fuerza es importante para volverte un barbaro.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            5,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        6
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        3
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Plus_11",
+        "name": "Fuerza plus",
+        "desc": "No necesitas tener una gran fuerza para ser un gran guerrero.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            13,
+            1
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        -6
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "STR",
+                        36
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Resistance_Plus5",
+        "name": "Resistance +5",
+        "desc": "Grants RES +5.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            9,
+            9
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "RES",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Defense_Plus5",
+        "name": "Defense +5",
+        "desc": "Grants DEF +5.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            9,
+            8
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Speed_Plus5",
+        "name": "Speed +5",
+        "desc": "Grants SPD +5.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            11,
+            10
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "SPD",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Skill_Plus5",
+        "name": "Skill +5",
+        "desc": "Grants SKL +5.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            11,
+            7
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Luck_Plus5",
+        "name": "Luck +5",
+        "desc": "Grants LCK +5.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            11,
+            8
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "LCK",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Dragonstone",
+        "name": "Dragonstone",
+        "desc": "Grants STR +10, SKL +10, DEF +10, RES+10.",
+        "icon_nid": "Neutral",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        10
+                    ],
+                    [
+                        "SKL",
+                        10
+                    ],
+                    [
+                        "DEF",
+                        10
+                    ],
+                    [
+                        "RES",
+                        10
+                    ]
+                ]
+            ],
+            [
+                "hidden",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Poisoned",
+        "name": "Poisoned",
+        "desc": "Reduce la defensa y resistencia a 0.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            3,
+            4
+        ],
+        "components": [
+            [
+                "negative",
+                null
+            ],
+            [
+                "time",
+                6
+            ],
+            [
+                "gba_poison",
+                5
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "DEF",
+                        0.5
+                    ],
+                    [
+                        "RES",
+                        0.5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "ResistPlus",
+        "name": "Resist+",
+        "desc": "Grants additional RES.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            5,
+            5
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "RES",
+                        7
+                    ]
+                ]
+            ],
+            [
+                "time",
+                7
+            ],
+            [
+                "upkeep_stat_change",
+                [
+                    [
+                        "RES",
+                        -1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Stoneskin",
+        "name": "Stoneskin",
+        "desc": "Take half damage but inflicts -2 SPD.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            9,
+            7
+        ],
+        "components": [
+            [
+                "time",
+                4
+            ],
+            [
+                "resist_multiplier",
+                0.5
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SPD",
+                        -4
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Stunned",
+        "name": "Stunned",
+        "desc": "Unit cannot act.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            4,
+            8
+        ],
+        "components": [
+            [
+                "time",
+                2
+            ],
+            [
+                "unselectable",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "MOV",
+                        -99
+                    ]
+                ]
+            ],
+            [
+                "cannot_use_items",
+                null
+            ],
+            [
+                "negative",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Sleep",
+        "name": "Sleep",
+        "desc": "Unit is asleep.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            4,
+            8
+        ],
+        "components": [
+            [
+                "time",
+                5
+            ],
+            [
+                "unselectable",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "MOV",
+                        -99
+                    ]
+                ]
+            ],
+            [
+                "negative",
+                null
+            ],
+            [
+                "cannot_use_items",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Petrify",
+        "name": "Petrify",
+        "desc": "Unit is petrified. Cannot avoid enemy attacks and suffers -30 dodge.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            2,
+            10
+        ],
+        "components": [
+            [
+                "time",
+                5
+            ],
+            [
+                "unselectable",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "MOV",
+                        -99
+                    ]
+                ]
+            ],
+            [
+                "cannot_use_items",
+                null
+            ],
+            [
+                "negative",
+                null
+            ],
+            [
+                "avoid",
+                -1000
+            ],
+            [
+                "crit_avoid",
+                -30
+            ],
+            [
+                "unit_flickering_tint",
+                [
+                    65,
+                    65,
+                    65
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Rescue",
+        "name": "Rescue",
+        "desc": "Unit is weighed down with a traveler.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "SKL",
+                        0.5
+                    ],
+                    [
+                        "SPD",
+                        0.5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Steal",
+        "name": "Steal",
+        "desc": "Permite robar a enemigos con menor velocidad.\nAumenta el rango de visi\u00f3n en 1.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            7,
+            10
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "ability",
+                "Steal"
+            ],
+            [
+                "sight_range_bonus",
+                1
+            ]
+        ]
+    },
+    {
+        "nid": "Steal_1",
+        "name": "Steal +",
+        "desc": "Permite robar a enemigos con menor velocidad.\nAumenta el rango de visi\u00f3n en 2.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            7,
+            10
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "ability",
+                "Steal"
+            ],
+            [
+                "sight_range_bonus",
+                2
+            ]
+        ]
+    },
+    {
+        "nid": "Steal_2",
+        "name": "Steal ++",
+        "desc": "Permite robar a enemigos con menor velocidad.\nAumenta el rango de visi\u00f3n en 3.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            7,
+            10
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "ability",
+                "Steal"
+            ],
+            [
+                "sight_range_bonus",
+                3
+            ]
+        ]
+    },
+    {
+        "nid": "Locktouch",
+        "name": "Locktouch",
+        "desc": "Unit can opened locks without a key.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            1,
+            0
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "locktouch",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Crit_Plus30",
+        "name": "Crit +30",
+        "desc": "Grants +30 Critical change",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            4,
+            13
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "crit",
+                30
+            ]
+        ]
+    },
+    {
+        "nid": "Crit_Plus15",
+        "name": "Crit +15",
+        "desc": "Grants +15 Critical change",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            13
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "crit",
+                15
+            ]
+        ]
+    },
+    {
+        "nid": "Anticrit",
+        "name": "Anticrit",
+        "desc": "Grants immunity to critical hits.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            10,
+            3
+        ],
+        "components": [
+            [
+                "crit_avoid",
+                1000
+            ]
+        ]
+    },
+    {
+        "nid": "Wretched_Air",
+        "name": "Wretched Air",
+        "desc": "Grants STR +10, SKL +10, DEF +10, RES +10.",
+        "icon_nid": "Neutral",
+        "icon_index": [
+            0,
+            1
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        10
+                    ],
+                    [
+                        "SKL",
+                        10
+                    ],
+                    [
+                        "DEF",
+                        10
+                    ],
+                    [
+                        "RES",
+                        10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Demon_Light",
+        "name": "Demon Light",
+        "desc": "Grants MAG +10, SKL +10, LCK +10, DEF +10, RES +15.",
+        "icon_nid": "Neutral",
+        "icon_index": [
+            0,
+            3
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "MAG",
+                        10
+                    ],
+                    [
+                        "SKL",
+                        10
+                    ],
+                    [
+                        "DEF",
+                        10
+                    ],
+                    [
+                        "RES",
+                        15
+                    ],
+                    [
+                        "LCK",
+                        10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Ravager",
+        "name": "Ravager",
+        "desc": "Grants STR +15, SKL +15, DEF +15, RES +15.",
+        "icon_nid": "Neutral",
+        "icon_index": [
+            0,
+            4
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        15
+                    ],
+                    [
+                        "SKL",
+                        15
+                    ],
+                    [
+                        "DEF",
+                        15
+                    ],
+                    [
+                        "RES",
+                        15
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Silence",
+        "name": "Silencio",
+        "desc": "La unidad no puede usar magia.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            9,
+            3
+        ],
+        "components": [
+            [
+                "negative",
+                null
+            ],
+            [
+                "cannot_use_magic_items",
+                null
+            ],
+            [
+                "time",
+                6
+            ]
+        ]
+    },
+    {
+        "nid": "Berserk",
+        "name": "Berserk",
+        "desc": "Unit is confused and can no longer tell friend from foe.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            10,
+            8
+        ],
+        "components": [
+            [
+                "negative",
+                null
+            ],
+            [
+                "time",
+                5
+            ],
+            [
+                "ignore_alliances",
+                null
+            ],
+            [
+                "unselectable",
+                null
+            ],
+            [
+                "change_ai",
+                "Pursue"
+            ]
+        ]
+    },
+    {
+        "nid": "Sword_Hit_Plus10",
+        "name": "Sword Hit +10",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            5,
+            6
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "hit",
+                10
+            ],
+            [
+                "condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Sword'"
+            ]
+        ]
+    },
+    {
+        "nid": "Torch",
+        "name": "Torch",
+        "desc": "Grants increased sight range in fog of war.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            8,
+            5
+        ],
+        "components": [
+            [
+                "decreasing_sight_range_bonus",
+                4
+            ],
+            [
+                "time",
+                4
+            ]
+        ]
+    },
+    {
+        "nid": "Void_Curse",
+        "name": "Void Curse",
+        "desc": "No exp gained for attacking this unit.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            10,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "enemy_exp_multiplier",
+                0
+            ]
+        ]
+    },
+    {
+        "nid": "Inspiration",
+        "name": "Inspiration",
+        "desc": "Aura - Grants +1 damage and +1 resist to allies.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            10,
+            4
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "aura",
+                "Inspiration_child"
+            ],
+            [
+                "aura_range",
+                3
+            ],
+            [
+                "aura_target",
+                "ally"
+            ]
+        ]
+    },
+    {
+        "nid": "Inspiration_child",
+        "name": "Inspired",
+        "desc": "Grants +1 damage and +1 resist.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            10,
+            4
+        ],
+        "components": [
+            [
+                "damage",
+                1
+            ],
+            [
+                "resist",
+                1
+            ]
+        ]
+    },
+    {
+        "nid": "Devil_Luck",
+        "name": "Devil Luck",
+        "desc": "Skill gained by equipping the Devil Axe.\nReceives damage equal to damage dealt.",
+        "icon_nid": "Axe",
+        "icon_index": [
+            0,
+            8
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "lifelink",
+                -1.0
+            ]
+        ]
+    },
+    {
+        "nid": "Eclipse_Helper",
+        "name": "Eclipse Helper",
+        "desc": "In order for enemies to use Eclipse, they must think they're inflicting a negative status or dealing damage.\nEclipse doesn't deal damage normally, so instead it secretly inflicts this status.",
+        "icon_nid": "Dark",
+        "icon_index": [
+            0,
+            3
+        ],
+        "components": [
+            [
+                "negative",
+                null
+            ],
+            [
+                "lost_on_end_combat2",
+                {
+                    "lost_on_self": true,
+                    "lost_on_ally": true,
+                    "lost_on_enemy": true,
+                    "lost_on_splash": true,
+                    "only_if_initiated": false
+                }
+            ]
+        ]
+    },
+    {
+        "nid": "Regeneracion",
+        "name": "Regeneracion",
+        "desc": "El combate se siente... Tienes que descansar por un momento.\nRecuperas cierta vida por cada turno.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            14
+        ],
+        "components": [
+            [
+                "regeneration",
+                0.1
+            ]
+        ]
+    },
+    {
+        "nid": "Aptitud",
+        "name": "Aptitud",
+        "desc": "Una habilidad que mejora los crecimientos.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            5,
+            42
+        ],
+        "components": [
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        15
+                    ],
+                    [
+                        "STR",
+                        15
+                    ],
+                    [
+                        "MAG",
+                        15
+                    ],
+                    [
+                        "SKL",
+                        15
+                    ],
+                    [
+                        "SPD",
+                        15
+                    ],
+                    [
+                        "LCK",
+                        15
+                    ],
+                    [
+                        "DEF",
+                        15
+                    ],
+                    [
+                        "RES",
+                        15
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_de_caballero",
+        "name": "Fuerza de caballero",
+        "desc": "Una fuerza la solo un arrogante caballero ha podido soportar. Aumenta su defensa ante\ntodo da\u00f1o.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            5,
+            31
+        ],
+        "components": [
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "DEF",
+                        1.5
+                    ],
+                    [
+                        "RES",
+                        1.5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Extra_Experiencia",
+        "name": "Extra Experiencia",
+        "desc": "Sabes que el crecer es necesario para poder siquiera seguir viviendo. Por eso, guardas\nm\u00e1s experiencia para poder aumentar tu poder oculto. Aumenta la Extra Experiencia\nobtenida.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            34
+        ],
+        "components": [
+            [
+                "enemy_wexp_multiplier",
+                1.5
+            ]
+        ]
+    },
+    {
+        "nid": "Corona_de_Vendedora",
+        "name": "Corona de Vendedora",
+        "desc": "Una habilidad que solo la descendencia de Anna ha podido lograr... \nDisminuye el precio que cuesta las armas y objetos. ",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            7,
+            45
+        ],
+        "components": [
+            [
+                "change_buy_price",
+                0
+            ]
+        ]
+    },
+    {
+        "nid": "Doble_accion",
+        "name": "Doble acci\u00f3n",
+        "desc": "Sabes que hacer para poder vivir. Puedes actuar doble por turno, favoreciendo la\nevasi\u00f3n y la huida del combate.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            15,
+            32
+        ],
+        "components": [
+            [
+                "charges_per_turn",
+                1
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_1",
+        "name": "Maximo PV +1",
+        "desc": "Tu vitalidad es necesaria. Aumenta el PV en +1 y su crecimiento en un 18%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        1
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        18
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_6",
+        "name": "Maximo PV -1",
+        "desc": "Tal vez tu vitalidad no sea necesaria, pero al menos logras crecer en mayor medida.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        -1
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        21
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_2",
+        "name": "Maximo PV +2",
+        "desc": "Tu vitalidad es necesaria. Aumenta el PV en +2 y su crecimiento en un 15%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            1,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        2
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        15
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_8",
+        "name": "Maximo PV -2",
+        "desc": "Tal vez tu vitalidad no sea necesaria, pero al menos logras crecer en mayor medida.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        -2
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        24
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_3",
+        "name": "Maximo PV +3",
+        "desc": "Tu vitalidad es necesaria. Aumenta el PV en +3 y su crecimiento en un 12%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        3
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        12
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_9",
+        "name": "Maximo PV -3",
+        "desc": "Tal vez tu vitalidad no sea necesaria, pero al menos logras crecer en mayor medida.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            10,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        -3
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        27
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_4",
+        "name": "Maximo PV +4",
+        "desc": "Tu vitalidad es necesaria. Aumenta el PV en +4 y su crecimiento en un 9%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            3,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        4
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        9
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_10",
+        "name": "Maximo PV -4",
+        "desc": "Tal vez tu vitalidad no sea necesaria, pero al menos logras crecer en mayor medida.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            11,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        -4
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        30
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_5",
+        "name": "Maximo PV +5",
+        "desc": "Tu vitalidad es necesaria. Aumenta el PV en +5 y su crecimiento en un 6%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            4,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        5
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        6
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_11",
+        "name": "Maximo PV +5",
+        "desc": "Tu vitalidad es necesaria. Aumenta el PV en +5 y su crecimiento en un 10%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        -5
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        33
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_7",
+        "name": "Maximo PV +5",
+        "desc": "Tu vitalidad es necesaria. Aumenta el PV en +6 y su crecimiento en un 3%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            5,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        6
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        3
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maximo_PV_12",
+        "name": "Maximo PV +5",
+        "desc": "Tu vitalidad es necesaria. Aumenta el PV en +6 y su crecimiento en un 5%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            13,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        -6
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        36
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Carpe_Diem",
+        "name": "Carpe Diem",
+        "desc": "",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            5,
+            14
+        ],
+        "components": []
+    },
+    {
+        "nid": "Asesino_de_chicas_magicas",
+        "name": "Asesino de chicas magicas",
+        "desc": "El haber unido tu poder con el hexen te ha creado un odio intenso por ese tipo de chicas.\nPermite atacar doble si matas a una unidad.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            19
+        ],
+        "components": [
+            [
+                "galeforce",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Pasion_homosexual",
+        "name": "Pasion homosexual",
+        "desc": "T\u00fa adicci\u00f3n a la pornografia homosexual siendo un chico magico, hizo que te atrajesen\nsin querer los chicos. Los miras, los observas...los deseas apasionadamente...",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            24
+        ],
+        "components": []
+    },
+    {
+        "nid": "Amor_a_la_lucha",
+        "name": "Amor a la lucha",
+        "desc": "Un amor intenso a la lucha inunda tus fuerzas y aumenta tu fuerza cuando luchas.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            20
+        ],
+        "components": [
+            [
+                "damage",
+                5
+            ]
+        ]
+    },
+    {
+        "nid": "Amor_a_la_lucha_1",
+        "name": "Amor a la lucha",
+        "desc": "Un amor intenso a la lucha inunda tus fuerzas y aumenta tu velocidad cuando luchas.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            18
+        ],
+        "components": [
+            [
+                "attack_speed",
+                5
+            ]
+        ]
+    },
+    {
+        "nid": "Vivir_para_servir",
+        "name": "Vivir para servir",
+        "desc": "El hecho de usar tu magia curativa igual te cura a t\u00ed mismo.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            14,
+            47
+        ],
+        "components": [
+            [
+                "live_to_serve",
+                0.5
+            ]
+        ]
+    },
+    {
+        "nid": "Aura",
+        "name": "Aura",
+        "desc": "Al ser un mago, debes tener una recuperaci\u00f3n de mana rapida.\nRecuperas 1 de mana cada turno.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            34
+        ],
+        "components": [
+            [
+                "mana_regeneration",
+                1
+            ]
+        ]
+    },
+    {
+        "nid": "Aura_Salvaje",
+        "name": "Aura Salvaje",
+        "desc": "Tu ira aumenta tu regeneraci\u00f3n de Mana.\nRecuperas 5 Mana cada turno y un 20% de t\u00fa PV.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            34
+        ],
+        "components": [
+            [
+                "mana_regeneration",
+                5
+            ],
+            [
+                "regeneration",
+                0.2
+            ],
+            [
+                "avoid",
+                20
+            ]
+        ]
+    },
+    {
+        "nid": "Aura_Curadora",
+        "name": "Aura curadora",
+        "desc": "Al ser una sacerdotista, debes tener una recuperaci\u00f3n de mana a\u00fan m\u00e1s rapida y mejor.\nRecuperas 2 de mana cada turno.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            34
+        ],
+        "components": [
+            [
+                "mana_regeneration",
+                2
+            ]
+        ]
+    },
+    {
+        "nid": "Aura_magistral",
+        "name": "Aura magistral",
+        "desc": "Has ascendido a ser un conocedor de magia profesional.\nObtienes 2 de Mana por turno.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            34
+        ],
+        "components": [
+            [
+                "mana_regeneration",
+                2
+            ]
+        ]
+    },
+    {
+        "nid": "Admiracion_a_Shannan",
+        "name": "Admiracion a Shannan",
+        "desc": "Una fuerte admiraci\u00f3n por el hace que seas mejor a la hora de pelear.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            25
+        ],
+        "components": [
+            [
+                "condition",
+                "unit.nid == \"Shannan\""
+            ]
+        ]
+    },
+    {
+        "nid": "Maestria_en_lanzas",
+        "name": "Maestria en lanzas",
+        "desc": "Al usar lanzas, aumentara su da\u00f1o en un 40%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            28
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "combat_condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Lance'"
+            ],
+            [
+                "damage_multiplier",
+                1.4
+            ]
+        ]
+    },
+    {
+        "nid": "Superioridad",
+        "name": "Superioridad",
+        "desc": "Al usar un tomo de fuego, aumentara el golpe en un 25% y el da\u00f1o\nen un 20%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            27
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Fire'"
+            ],
+            [
+                "hit",
+                25
+            ],
+            [
+                "damage_multiplier",
+                1.2
+            ]
+        ]
+    },
+    {
+        "nid": "Maestro_En_Armas",
+        "name": "Maestro en armas",
+        "desc": "Al usar un tomo de fuego, reducira el da\u00f1o recibido en un 20%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            6,
+            46
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Fire'"
+            ],
+            [
+                "resist_multiplier",
+                0.8
+            ]
+        ]
+    },
+    {
+        "nid": "Vientos_veloces",
+        "name": "Vientos veloces",
+        "desc": "Si la unidad usa magia de viento, aumentara su velocidad en un 50% y\naumenta la probabilidad de critico en un 300% en el siguiente golpe.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            3,
+            23
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Wind'"
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "SPD",
+                        1.5
+                    ]
+                ]
+            ],
+            [
+                "pcc_static",
+                3.0
+            ]
+        ]
+    },
+    {
+        "nid": "Ira",
+        "name": "Ira",
+        "desc": "Aumenta el acierto critico en un 25% si es que tienes poca vida,\nadem\u00e1s de aumentar el acierto en un 15%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            35
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "combat_condition",
+                "unit.get_hp() <= unit.get_max_hp()/2\n"
+            ],
+            [
+                "crit",
+                25
+            ],
+            [
+                "hit",
+                15
+            ]
+        ]
+    },
+    {
+        "nid": "Masturbacion",
+        "name": "Masturbaci\u00f3n",
+        "desc": "Una tecnica la cual permite liberarte del placer interno que\ntienes, que impide canalizar tu poder oscuro.\nAumenta la canalizaci\u00f3n de Mana y el poder de la magia oscura.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            33
+        ],
+        "components": [
+            [
+                "mana_regeneration",
+                2
+            ],
+            [
+                "condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Dark'"
+            ],
+            [
+                "damage_multiplier",
+                1.2
+            ]
+        ]
+    },
+    {
+        "nid": "Sacrificio_de_sangre",
+        "name": "Sacrificio de sangre",
+        "desc": "La sangre de los enemigos alegra al dios que adoras.\nCada vez que atacas, le haces un da\u00f1o por porcentaje cada vez que\nlo da\u00f1as y te recuperas por matarlo.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            7,
+            28
+        ],
+        "components": [
+            [
+                "post_combat_damage_percent",
+                0.3
+            ],
+            [
+                "lifelink",
+                0.5
+            ]
+        ]
+    },
+    {
+        "nid": "Lujuria",
+        "name": "Lujuria",
+        "desc": "Usar este traje... incomoda. Te hace ver como una prostituta\nesperando su siguiente cliente...",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            6,
+            26
+        ],
+        "components": [
+            [
+                "exp_multiplier",
+                1.1
+            ]
+        ]
+    },
+    {
+        "nid": "Anillo_de_caballero",
+        "name": "Anillo de caballero",
+        "desc": "Un anillo que replica el movimiento de un caballero.\nDa la habilidad Canto.",
+        "icon_nid": "Knight Ring",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "canto_plus",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Anillo_de_persecucion",
+        "name": "Anillo de persecuci\u00f3n",
+        "desc": "Un anillo que permite atacar dos veces antes que el enemigo lo realice.",
+        "icon_nid": "Pursuit",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "all_brave",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Anillo_de_ganga",
+        "name": "Anillo de ganga",
+        "desc": "Un anillo que reduce los precios a la mitad. \u00a1Los vendedores seguramente se quedaron\nboquiabiertos al ver reluciente anillo!",
+        "icon_nid": "Bargain Band",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "change_buy_price",
+                0.5
+            ]
+        ]
+    },
+    {
+        "nid": "Armadura_de_cuero",
+        "name": "A. de cuero",
+        "desc": "Una simple armadura para mercenarios.\nSirve bien para cubrirte de los golpes.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 1",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        2
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "A_de_voladora",
+        "name": "T. de voladora",
+        "desc": "Una tunica hecha para protegerse de los arcos y aumentar\nla fuerza de los voladores.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 29",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        1
+                    ],
+                    [
+                        "STR",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Tunica_Ladron",
+        "name": "Tunica Ladron",
+        "desc": "Una tunica para ladrones que se dedican a robar al resto.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 19",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "SPD",
+                        1
+                    ],
+                    [
+                        "LCK",
+                        2
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Ropa_Peleona",
+        "name": "Ropa Peleona",
+        "desc": "Unas ropas para un luchador promedio, cuya vida es en el\nuso de la hacha.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 31",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        1
+                    ],
+                    [
+                        "DEF",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Tunica_Certera",
+        "name": "Tunica certera",
+        "desc": "Unas tunicas para un arquero que ha aprendido el\nuso del arco a lo largo de su vida.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 3",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        1
+                    ],
+                    [
+                        "DEF",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Armadura_Dorada",
+        "name": "Armadura Dorada",
+        "desc": "Una armadura obtenida tras una ardua batalla entre dos\nideales. Solo Javier.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 18_1",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        3
+                    ],
+                    [
+                        "RES",
+                        3
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Traje_Samurai",
+        "name": "Traje samurai",
+        "desc": "Un traje de los mirmidones, cuya alma esta puesto\nen ella.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 24",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        1
+                    ],
+                    [
+                        "SPD",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Armadura_pesada",
+        "name": "Armadura pesada",
+        "desc": "Una armadura hecha para caballeros pesados.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 15",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Tunica_Santa",
+        "name": "Tunica Santa",
+        "desc": "Una tunica para aquellos que profesan una religi\u00f3n santa y pura.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 28",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "RES",
+                        2
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Armadura_caballerezca",
+        "name": "Armadura jinete",
+        "desc": "Una armadura para aquellos jineres que estan en desarrollo.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 13",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "HP",
+                        2
+                    ],
+                    [
+                        "DEF",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Armadura_de_metal",
+        "name": "A. de metal",
+        "desc": "Una armadura algo pesada...\nQuizas sirva mejor para soldados.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 2",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        3
+                    ],
+                    [
+                        "RES",
+                        2
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Tunica_de_magos",
+        "name": "T. de magos",
+        "desc": "Una bella tunica la cual sirve para los magos\nprotegerse de ataques fisicos como magicos.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 23",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        1
+                    ],
+                    [
+                        "RES",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Tunica_Oscura_1",
+        "name": "Tunica Oscura",
+        "desc": "Una tunica usada por Manfroy...\n\u00bfQu\u00e9 sucede? \u00bfPor qu\u00e9 lo puedes usar?\n\u00bfQui\u00e9n fuiste realmente en tu pasado?",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 30",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "MAG",
+                        2
+                    ],
+                    [
+                        "DEF",
+                        2
+                    ],
+                    [
+                        "RES",
+                        4
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Tunica_Oscura_2",
+        "name": "Tunica Oscura",
+        "desc": "Una tunica hecha para magos oscuros las cuales les permiten\ncanalizar sus poderes.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 30",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "MAG",
+                        1
+                    ],
+                    [
+                        "RES",
+                        1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Armadura_de_combate",
+        "name": "Armadura de combate",
+        "desc": "Una armadura hecha para el combate al frente.\nEncontrarlo fue una experiencia desagradable, para ser sincero.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 21",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        2
+                    ],
+                    [
+                        "DEF",
+                        4
+                    ],
+                    [
+                        "RES",
+                        2
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Tunica_de_Rey",
+        "name": "Tunica de Rey",
+        "desc": "Una tunica hecha para un verdadero rey, y no Chagall.\nAun escupes en su tumba.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 26",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        2
+                    ],
+                    [
+                        "DEF",
+                        3
+                    ],
+                    [
+                        "RES",
+                        3
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Tunica_de_Pecador",
+        "name": "Tunica de Pecador",
+        "desc": "Una tunica hecha para pecadores que llegarian\nha ser santos, pero no lo lograron.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Armor 28",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "LCK",
+                        2
+                    ],
+                    [
+                        "DEF",
+                        3
+                    ],
+                    [
+                        "RES",
+                        3
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Escudo",
+        "name": "Escudo",
+        "desc": "Un escudo el cual puede ser usado por cualquiera.\nReduce en un 10% el da\u00f1o fisico.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 1",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "target.get_weapon() and item_system.weapon_type(target, target.get_weapon()) == 'Sword','Lance','Axe','Bow','Knife'"
+            ],
+            [
+                "resist_multiplier",
+                0.9
+            ]
+        ]
+    },
+    {
+        "nid": "Escudo_acero",
+        "name": "Escudo acero",
+        "desc": "Un escudo el cual es bastante resistente.\nReduce en un 15% el da\u00f1o fisico.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 3",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "target.get_weapon() and item_system.weapon_type(target, target.get_weapon()) == 'Sword','Lance','Axe','Bow','Knife'"
+            ],
+            [
+                "resist_multiplier",
+                0.85
+            ]
+        ]
+    },
+    {
+        "nid": "Escudo_plata",
+        "name": "Escudo plata",
+        "desc": "Un escudo el cual es muy valiosa.\nReduce en un 20% el da\u00f1o fisico.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 7",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "target.get_weapon() and item_system.weapon_type(target, target.get_weapon()) == 'Sword','Lance','Axe','Bow','Knife'"
+            ],
+            [
+                "resist_multiplier",
+                0.8
+            ]
+        ]
+    },
+    {
+        "nid": "Escudo_magico",
+        "name": "Escudo magico",
+        "desc": "Un escudo imbuido en magia artificial.\nReduce en un 10% el da\u00f1o magico.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 2",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "target.get_weapon() and item_system.weapon_type(target, target.get_weapon()) == 'Fire','Thunder','Wind','Light','Dark'"
+            ],
+            [
+                "resist_multiplier",
+                0.9
+            ]
+        ]
+    },
+    {
+        "nid": "Escudo_magico1",
+        "name": "Escudo magico +",
+        "desc": "Un escudo imbuido en poca magia pura.\nReduce en un 15% el da\u00f1o magico.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 5",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "target.get_weapon() and item_system.weapon_type(target, target.get_weapon()) == 'Fire','Thunder','Wind','Light','Dark'"
+            ],
+            [
+                "resist_multiplier",
+                0.85
+            ]
+        ]
+    },
+    {
+        "nid": "Escudo_magico2",
+        "name": "Escudo magico +",
+        "desc": "Un escudo imbuido en magia pura.\nReduce en un 20% el da\u00f1o magico.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 8",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "target.get_weapon() and item_system.weapon_type(target, target.get_weapon()) == 'Fire','Thunder','Wind','Light','Dark'"
+            ],
+            [
+                "resist_multiplier",
+                0.85
+            ]
+        ]
+    },
+    {
+        "nid": "Escudo_oro",
+        "name": "Escudo de oro",
+        "desc": "Un escudo el cual ha sido santificado por todos.\nReduce en un 30% el da\u00f1o fisico y el da\u00f1o magico.",
+        "icon_nid": "{EldritchA, Indogutsu Tenbuki} (Tactics Ogre) Shield 4",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "resist_multiplier",
+                0.7
+            ]
+        ]
+    },
+    {
+        "nid": "Escudo_de_Sangre",
+        "name": "Escudo de Sangre",
+        "desc": "Reduce el ataque critico del enemigo en un 90%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            15,
+            22
+        ],
+        "components": [
+            [
+                "crit_avoid",
+                90
+            ]
+        ]
+    },
+    {
+        "nid": "Espiritu_desconocido",
+        "name": "Espiritu desconocido",
+        "desc": "Un esp\u00edritu el cual permite que realices da\u00f1o tanto fisico como magico aun si usas magia o armas fisicas.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            36
+        ],
+        "components": [
+            [
+                "dynamic_damage",
+                "STR * 0.6 + MAG * 0.6"
+            ]
+        ]
+    },
+    {
+        "nid": "La_Danza_Macabra",
+        "name": "La Danza Macabra",
+        "desc": "Una danza unica de los magos amarillos los cuales permiten canalizar sus poderes\ncon el tiempo que pasan.\n+15 de da\u00f1o magico en los turnos multiplos de 5.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            14,
+            35
+        ],
+        "components": [
+            [
+                "condition",
+                "game.turncount % 5 == 1"
+            ],
+            [
+                "damage",
+                15
+            ]
+        ]
+    },
+    {
+        "nid": "Rosa_Salvaje",
+        "name": "Rosa Salvaje",
+        "desc": "El arte del hacha hace que tu ataque aumente cuando luchas en el suelo.\n+50% de ataque al luchar en tierra.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            10,
+            35
+        ],
+        "components": [
+            [
+                "distant_counter",
+                null
+            ],
+            [
+                "condition",
+                "game.tilemap.get_terrain(unit.position) in ('1')\n"
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "STR",
+                        1.5
+                    ]
+                ]
+            ],
+            [
+                "class_skill",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Tulipan_noble",
+        "name": "Tulipan noble",
+        "desc": "El arte de la nobleza y de la pobreza ha hecho que comiences a fijarte en esforzarte m\u00e1s.\nRealizas un da\u00f1o de 10 a los enemigos alrededor al acabar de atacar.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            35
+        ],
+        "components": [
+            [
+                "post_combat_splash",
+                10
+            ],
+            [
+                "post_combat_splash_aoe",
+                1
+            ],
+            [
+                "class_skill",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Maldecir",
+        "name": "Maldecir",
+        "desc": "La magia oscura ha poseido todo tu cuerpo que no lo sientes m\u00e1s.\nAl ser atacada, tu velocidad de combate aumenta en 5.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            15,
+            43
+        ],
+        "components": [
+            [
+                "defense_speed",
+                5
+            ]
+        ]
+    },
+    {
+        "nid": "Pasivo",
+        "name": "Pasivo",
+        "desc": "La educaci\u00f3n recibida te ha hecho m\u00e1s pasivo a recibir y a quedarte callado.\nAumenta el critico hecho en el segundo golpe,\nadem\u00e1s, podr\u00e1s duplicar cuando te ataquen.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            6,
+            24
+        ],
+        "components": [
+            [
+                "pcc_static",
+                2.0
+            ],
+            [
+                "can_double_on_defense",
+                null
+            ],
+            [
+                "mana_regeneration",
+                2
+            ]
+        ]
+    },
+    {
+        "nid": "Lucha_pirata",
+        "name": "Lucha pirata",
+        "desc": "Al haber estado tanto tiempo luchando en el mar, te has vuelto m\u00e1s agil.\nAumenta todas tus estadisticas en un 10% al luchar en el oceano y en tierra.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            10,
+            50
+        ],
+        "components": [
+            [
+                "condition",
+                "game.tilemap.get_terrain(unit.position) in ('1','11')\n"
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "SKL",
+                        1.1
+                    ],
+                    [
+                        "STR",
+                        1.1
+                    ],
+                    [
+                        "MAG",
+                        1.1
+                    ],
+                    [
+                        "SPD",
+                        1.1
+                    ],
+                    [
+                        "LCK",
+                        1.1
+                    ],
+                    [
+                        "DEF",
+                        1.1
+                    ],
+                    [
+                        "RES",
+                        1.1
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Supervivencia",
+        "name": "Supervivencia",
+        "desc": "Tras todo lo que viviste, es momento de seguir aguantado.\nNo puedes caer tan facil ante la muerte. Si tu PV esta a menos del\n25%, reduciras el da\u00f1o en un 70% y tu da\u00f1o aumentara en un 250%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            6,
+            9
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "combat_condition",
+                "unit.get_hp() <= unit.get_max_hp()/4\n"
+            ],
+            [
+                "resist_multiplier",
+                0.3
+            ],
+            [
+                "damage_multiplier",
+                2.5
+            ]
+        ]
+    },
+    {
+        "nid": "Oracion",
+        "name": "Oraci\u00f3n",
+        "desc": "Permite sobrevivir a un golpe mortal cuando estas en una situaci\u00f3n critica (25% de PV).\nAumenta siempre la evasi\u00f3n en un 15%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            5,
+            32
+        ],
+        "components": [
+            [
+                "avoid",
+                15
+            ],
+            [
+                "combat_condition",
+                "unit.get_hp() <= unit.get_max_hp()/4\n"
+            ],
+            [
+                "miracle",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "new",
+        "name": "Regeneracion",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": []
+    },
+    {
+        "nid": "Veneno_de_ladron",
+        "name": "Veneno de ladron",
+        "desc": "Un veneno que te han ense\u00f1ado desde que iniciaste como ladron a usarla contra tus enemigos.\nLes das el estado Veneno.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            30
+        ],
+        "components": [
+            [
+                "give_status_after_attack",
+                "Poisoned"
+            ]
+        ]
+    },
+    {
+        "nid": "Invocar",
+        "name": "Invocar",
+        "desc": "Una habilidad unica de una Obispa Oscura.\nConvoca al inicio del combate a tus subditos para que peleen contigo.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            13,
+            41
+        ],
+        "components": [
+            [
+                "upkeep_event",
+                "Global Invocar_Soldados"
+            ]
+        ]
+    },
+    {
+        "nid": "Astra",
+        "name": "Astra",
+        "desc": "Realizas cinco ataques con un aumento del 50% de da\u00f1o. (HAB * 3)\nSolo Harold.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            32
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "SKILL"
+            ],
+            [
+                "attack_proc",
+                "Astra_Proc"
+            ]
+        ]
+    },
+    {
+        "nid": "Astra_1",
+        "name": "Astra",
+        "desc": "Realizas cinco ataques. (HAB * 3)",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            32
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "SKILL"
+            ],
+            [
+                "attack_proc",
+                "Astra_Proc_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Astra_Proc",
+        "name": "Astra",
+        "desc": "Realizas cinco ataques con un aumento del 50% de da\u00f1o.\nSolo Harold.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            32
+        ],
+        "components": [
+            [
+                "damage_multiplier",
+                1.5
+            ],
+            [
+                "dynamic_multiattacks",
+                "5"
+            ]
+        ]
+    },
+    {
+        "nid": "Astra_Proc_1",
+        "name": "Astra",
+        "desc": "Realizas cinco ataques.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            32
+        ],
+        "components": [
+            [
+                "dynamic_multiattacks",
+                "5"
+            ]
+        ]
+    },
+    {
+        "nid": "Hacha_Vencedora",
+        "name": "Hacha Vencedora",
+        "desc": "El arte de la hacha la tienes por las venas.\nSi el enemigo usa armas fisicas, +25% de critico.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            29
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "target.get_weapon() and item_system.weapon_type(target, target.get_weapon()) == 'Sword','Lance','Axe','Bow','Knife'"
+            ],
+            [
+                "crit",
+                25
+            ]
+        ]
+    },
+    {
+        "nid": "Caballera",
+        "name": "Caballer\u00eda",
+        "desc": "Una habilidad unica de Hermina.\nAumenta el ataque, defensa y resistencia en 1.15 al estar junto a un aliado.\nSi se junta con m\u00e1s, su medidor aumentara.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            50
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "condition",
+                "unit_funcs.check_focus(unit,1) == 1"
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "STR",
+                        1.15
+                    ],
+                    [
+                        "DEF",
+                        1.15
+                    ],
+                    [
+                        "RES",
+                        1.15
+                    ]
+                ]
+            ],
+            [
+                "stack",
+                3
+            ]
+        ]
+    },
+    {
+        "nid": "Generocidad",
+        "name": "Generosidad",
+        "desc": "La generosidad de una protectora ha animado a tus compa\u00f1eros.\nAumenta en 5 la defensa y resistencia de los aliados en un rango de 3 casillas.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            37
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "aura",
+                "Generocidad_1"
+            ],
+            [
+                "aura_range",
+                3
+            ],
+            [
+                "aura_target",
+                "unit"
+            ]
+        ]
+    },
+    {
+        "nid": "Generocidad_1",
+        "name": "Generosidad",
+        "desc": "La generosidad de una protectora ha animado a tus compa\u00f1eros.\nAumenta en 5 la defensa y resistencia de los aliados en un rango de 3 casillas.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            37
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        5
+                    ],
+                    [
+                        "RES",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Quiebra_Moral",
+        "name": "Quiebra moral",
+        "desc": "Insultar al rival hara que aumenta el da\u00f1o hecho al rival en un 20%.\nUna tecnica de mercenaria callejera.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            1,
+            15
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "damage_multiplier",
+                1.2
+            ]
+        ]
+    },
+    {
+        "nid": "Sed_draconaria",
+        "name": "Sed draconaria",
+        "desc": "Si tu PV es menor al 75%, aumentara el da\u00f1o hecho en un 150%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            7,
+            35
+        ],
+        "components": [
+            [
+                "class_skill",
+                null
+            ],
+            [
+                "combat_condition",
+                "unit.get_hp() <= unit.get_max_hp()/1.5"
+            ],
+            [
+                "damage_multiplier",
+                1.5
+            ]
+        ]
+    },
+    {
+        "nid": "Precision_de_Aguila",
+        "name": "Precisi\u00f3n de \u00e1guila",
+        "desc": "Aumenta el da\u00f1o y el multiplicador critico en un 150%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            11,
+            29
+        ],
+        "components": [
+            [
+                "pcc_static",
+                3.0
+            ],
+            [
+                "damage_multiplier",
+                1.5
+            ]
+        ]
+    },
+    {
+        "nid": "Arco_1",
+        "name": "Arco +1",
+        "desc": "Aumenta la distancia al usar arcos.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            29
+        ],
+        "components": [
+            [
+                "condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Bow'"
+            ],
+            [
+                "modify_maximum_range",
+                4
+            ],
+            [
+                "modify_minimum_range",
+                3
+            ]
+        ]
+    },
+    {
+        "nid": "Elite",
+        "name": "Elite",
+        "desc": "Duplica la experiencia recibida.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            1,
+            9
+        ],
+        "components": [
+            [
+                "exp_multiplier",
+                2.0
+            ]
+        ]
+    },
+    {
+        "nid": "Combate_Salvaje",
+        "name": "Combate Salvaje",
+        "desc": "Usa la fuerza y una parte de la defensa para determinar el da\u00f1o.\n(Activaci\u00f3n: PV/2 + DEF)",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            44
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "Defense221"
+            ],
+            [
+                "alternate_damage_formula",
+                "SKILLLL"
+            ]
+        ]
+    },
+    {
+        "nid": "Asalto_Magico",
+        "name": "Asalto Magico",
+        "desc": "Si la unidad usa magia, disminuye el da\u00f1o recibido del siguiente ataque.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            18
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Fire', 'Thunder', 'Wind'"
+            ],
+            [
+                "resist_follow_up",
+                0.5
+            ]
+        ]
+    },
+    {
+        "nid": "Debilidad_Carismatica",
+        "name": "Debilidad Carismatica",
+        "desc": "Disminuye en un 25% el da\u00f1o de los\nenemigos a 3 casillas.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            1,
+            15
+        ],
+        "components": [
+            [
+                "aura",
+                "Debilidad_Carismatica_1"
+            ],
+            [
+                "aura_range",
+                3
+            ],
+            [
+                "aura_target",
+                "enemy"
+            ]
+        ]
+    },
+    {
+        "nid": "Debilidad_Carismatica_1",
+        "name": "Debilidad Carismatica",
+        "desc": "Disminuye en un 25% el da\u00f1o de los\nenemigos al 3 casillas.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            1,
+            15
+        ],
+        "components": [
+            [
+                "damage_multiplier",
+                0.75
+            ],
+            [
+                "hidden",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Gran_Escudo",
+        "name": "Gran Escudo",
+        "desc": "Reduce el da\u00f1o de las armas fisicas en un 50%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            22
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "target.get_weapon() and item_system.weapon_type(target, target.get_weapon()) == 'Sword','Lance','Axe','Bow','Knife'"
+            ],
+            [
+                "resist_multiplier",
+                0.5
+            ]
+        ]
+    },
+    {
+        "nid": "Trueno_funesto",
+        "name": "Trueno funesto",
+        "desc": "Si la unidad posee el 25% de su PV total,\n+3 de da\u00f1o, +15 de critico y +20 de acierto.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            2,
+            38
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "unit.get_hp() <= unit.get_max_hp()/4"
+            ],
+            [
+                "damage",
+                3
+            ],
+            [
+                "crit",
+                15
+            ],
+            [
+                "hit",
+                20
+            ]
+        ]
+    },
+    {
+        "nid": "Furia",
+        "name": "Furia",
+        "desc": "Aumenta en un 50% de da\u00f1o los ataques, pero recibe 5 de da\u00f1o al final del turno.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            7,
+            43
+        ],
+        "components": [
+            [
+                "damage_multiplier",
+                1.5
+            ],
+            [
+                "endstep_damage",
+                5
+            ]
+        ]
+    },
+    {
+        "nid": "Drenar_Fuerza",
+        "name": "Drenar Fuerza",
+        "desc": "Tras el ataque, tanto ofensivo como defensivo, disminuye la fuerza del enemigo\nen 3, pero reduce la velocidad del usuario en 5.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            1,
+            15
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "SPD",
+                        -5
+                    ]
+                ]
+            ],
+            [
+                "give_status_after_combat",
+                "Drenar_Fuerza_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Drenar_Fuerza_1",
+        "name": "Drenar Fuerza",
+        "desc": "Tras el ataque, tanto ofensivo como defensivo, disminuye la fuerza dele enemigo\nen 3, pero reduce la velocidad del usuario en 5.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            1,
+            15
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        -3
+                    ]
+                ]
+            ],
+            [
+                "hidden",
+                null
+            ],
+            [
+                "time",
+                1
+            ],
+            [
+                "lost_on_end_chapter",
+                null
+            ],
+            [
+                "negative",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Arco_Legendario",
+        "name": "Leyenda Arquera",
+        "desc": "Al usar un arco, siempre podr\u00e1s contraatacar a cualquier distancia.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            11,
+            28
+        ],
+        "components": [
+            [
+                "distant_counter",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Fealdad_Defensora",
+        "name": "Fealdad Defensora",
+        "desc": "Tiene una chance de que el da\u00f1o hecho se vea reducido no solo\npor las defensas/resistencias, sino por parte del ataque. \n(Activaci\u00f3n = SUE + DEF/2)",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            13,
+            36
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "Ayuda_1"
+            ],
+            [
+                "alternate_resist_formula",
+                "Ayuda"
+            ]
+        ]
+    },
+    {
+        "nid": "Persecucion",
+        "name": "Persecuci\u00f3n",
+        "desc": "Las armas ahora atacaran dos veces.\n(Activaci\u00f3n: Vel del usario)",
+        "icon_nid": "{Lisandra Brave} (FE5 Recolor) 178 8x8",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "Activaci\u00f3n"
+            ],
+            [
+                "attack_proc",
+                "Persecucion_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Critico",
+        "name": "Critico",
+        "desc": "Si se realiza un ataque, se multiplicara por 1.5 veces.\nSi se realiza un critico, har\u00e1 4 veces m\u00e1s el da\u00f1o.\n(Activaci\u00f3n: HAB * 2)",
+        "icon_nid": "{Lisandra Brave} (FE5 Recolor) 185 8x8",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "Activaci\u00f3n"
+            ],
+            [
+                "attack_proc",
+                "Critico_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Critico_1",
+        "name": "Critico",
+        "desc": "El critico hara 400% de da\u00f1o en lugar de 300%.",
+        "icon_nid": "{Lisandra Brave} (FE5 Recolor) 185 8x8",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "alternate_critical_multiplier_formula",
+                "ASSDAS_1"
+            ],
+            [
+                "alternate_damage_formula",
+                "Why"
+            ],
+            [
+                "hidden",
+                null
+            ],
+            [
+                "hidden_if_inactive",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Persecucion_1",
+        "name": "Persecuci\u00f3n",
+        "desc": "Las armas ahora atacaran dos veces.\n(Activaci\u00f3n: Vel del usario)",
+        "icon_nid": "{Lisandra Brave} (FE5 Recolor) 178 8x8",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "all_brave",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Continuar",
+        "name": "Continuar",
+        "desc": "A\u00f1ade un ataque al enemigo dependiendo de la velocidad\ndel usuario.\n(Activaci\u00f3n: Vel del usario + 20%)",
+        "icon_nid": "{Lisandra Brave} (FE5 Recolor) 179 8x8",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "Activaci\u00f3n_1"
+            ],
+            [
+                "attack_proc",
+                "Continuar_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Continuar_1",
+        "name": "Continuar",
+        "desc": "A\u00f1ade un ataque al enemigo dependiendo de la velocidad\ndel usuario.\n(Activaci\u00f3n: Vel del usario + 20%)",
+        "icon_nid": "{Lisandra Brave} (FE5 Recolor) 179 8x8",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "dynamic_multiattacks",
+                "1"
+            ]
+        ]
+    },
+    {
+        "nid": "Letalidad",
+        "name": "Letalidad",
+        "desc": "Una habilidad capaz de matar a quien\nse interponga en su camino.\n(Activaci\u00f3n: Hab/2)",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            10,
+            36
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "Ayudadme"
+            ],
+            [
+                "damage",
+                99
+            ],
+            [
+                "crit",
+                99
+            ]
+        ]
+    },
+    {
+        "nid": "Putrefaccion",
+        "name": "Putrefacci\u00f3n",
+        "desc": "Reduce todo da\u00f1o recibido en un 50%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            34
+        ],
+        "components": [
+            [
+                "resist_multiplier",
+                0.5
+            ]
+        ]
+    },
+    {
+        "nid": "Putrefaccion_1",
+        "name": "Sangre demoniaca",
+        "desc": "Recuperas 25% de la vida al inicio del turno.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            4,
+            36
+        ],
+        "components": [
+            [
+                "regeneration",
+                0.25
+            ]
+        ]
+    },
+    {
+        "nid": "Putrefaccion_2",
+        "name": "Maldici\u00f3n",
+        "desc": "Aumenta el critico en un 500% en el segundo golpe.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            13,
+            35
+        ],
+        "components": [
+            [
+                "pcc_static",
+                5.0
+            ]
+        ]
+    },
+    {
+        "nid": "Desgarre_Anal",
+        "name": "Desgarre Anal",
+        "desc": "La violaci\u00f3n no es divertida. \nT\u00fa trasero comienza a sangrar a intervalos.\nReduce tu movimiento en un 25% y al culminar el turno, recibes -1 de PV.",
+        "icon_nid": "Anal_bleed_status",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "MOV",
+                        0.75
+                    ]
+                ]
+            ],
+            [
+                "endstep_damage",
+                1
+            ]
+        ]
+    },
+    {
+        "nid": "Ventaja",
+        "name": "Ventaja",
+        "desc": "Si el PV del usuario es menor al 100%:\nSiempre atacara primero el usuario.",
+        "icon_nid": "Vantage",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "condition",
+                "unit.get_hp() <= unit.get_max_hp()/1"
+            ],
+            [
+                "attack_proc",
+                "Ventaja_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Ventaja_2",
+        "name": "Carga",
+        "desc": "Si el PV del usuario es menor al 100%:\nUsa un octavo de PV para aumentar el da\u00f1o.",
+        "icon_nid": "Accost",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "condition",
+                "unit.get_hp() <= unit.get_max_hp()/1"
+            ],
+            [
+                "alternate_damage_formula",
+                "EQUATION"
+            ]
+        ]
+    },
+    {
+        "nid": "Ventaja_1",
+        "name": "Ventaja",
+        "desc": "Si el PV del usuario es menor al 100%:\nSiempre atacara primero el usuario.",
+        "icon_nid": "Vantage",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "vantage",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Balista_matadora",
+        "name": "Balista matadora",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la velocidad en un 50%.\n-Permite contraatacar a cualquier distancia.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            22
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Balista_matadora_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Balista_matadora_1",
+        "name": "Balista matadora",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la velocidad en un 50%.\n-Permite contraatacar a cualquier distancia.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            22
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "SPD",
+                        1.5
+                    ]
+                ]
+            ],
+            [
+                "distant_counter",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Fuego_Cruzado",
+        "name": "Fuego Cruzado",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la velocidad y habilidad en 30%\n-A\u00f1ade el Movimiento al da\u00f1o de la unidad.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            47
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Fuego_Cruzado_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Fuego_Cruzado_1",
+        "name": "Fuego Cruzado 1",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la velocidad y habilidad en 30%\n-A\u00f1ade el Movimiento al da\u00f1o de la unidad.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            47
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "SKL",
+                        1.3
+                    ],
+                    [
+                        "SPD",
+                        1.3
+                    ]
+                ]
+            ],
+            [
+                "damage_formula_override",
+                "EQUATION_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Santa_Cruz",
+        "name": "Santa Cruz",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta todas las estadisticas en un 10%.\n-Permite moverse una vez m\u00e1s si la unidad asesina una unidad.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            15,
+            32
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Santa_Cruz_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Santa_Cruz_1",
+        "name": "Santa Cruz",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta todas las estadisticas en un 10%.\n-Permite moverse una vez m\u00e1s si la unidad asesina una unidad.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            15,
+            32
+        ],
+        "components": [
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "STR",
+                        1.1
+                    ],
+                    [
+                        "MAG",
+                        1.1
+                    ],
+                    [
+                        "SKL",
+                        1.1
+                    ],
+                    [
+                        "SPD",
+                        1.1
+                    ],
+                    [
+                        "LCK",
+                        1.1
+                    ],
+                    [
+                        "DEF",
+                        1.1
+                    ],
+                    [
+                        "RES",
+                        1.1
+                    ]
+                ]
+            ],
+            [
+                "galeforce",
+                null
+            ],
+            [
+                "hidden",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Mujer",
+        "name": "Fuerza de mujer",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la fuerza y habilidad en un 30%.\n-Aumenta en 5 la fuerza de los aliados en el \u00e1rea.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            23
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Fuerza_Mujer_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Mujer_1",
+        "name": "Fuerza de mujer",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la fuerza y habilidad en un 30%.\n-Aumenta en 5 la fuerza de los aliados en el \u00e1rea.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            23
+        ],
+        "components": [
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "STR",
+                        1.3
+                    ],
+                    [
+                        "SKL",
+                        1.3
+                    ]
+                ]
+            ],
+            [
+                "aura",
+                "Fuerza_Mujer_2"
+            ],
+            [
+                "aura_range",
+                3
+            ],
+            [
+                "aura_target",
+                "unit"
+            ],
+            [
+                "hidden",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Fuerza_Mujer_2",
+        "name": "Fuerza de mujer",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la fuerza y habilidad en un 30%.\n-Aumenta en 5 la fuerza de los aliados en el \u00e1rea.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            9,
+            23
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "Stat Change",
+                        5
+                    ]
+                ]
+            ],
+            [
+                "hidden",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Santidad_ciega",
+        "name": "Santidad ciega",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la habilidad en un 50%\n-Permite sobrevivir a un golpe letal si la unidad tiene m\u00e1s de un 1 de PV.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            11,
+            37
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Santidad_ciega_1"
+            ]
+        ]
+    },
+    {
+        "nid": "new_1",
+        "name": "new_1",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SPD",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "new_2",
+        "name": "new_1",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "new_3",
+        "name": "new_1",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "MAG",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "new_4",
+        "name": "new_1",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "SKL",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "new_5",
+        "name": "new_1",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "DEF",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "new_6",
+        "name": "new_1",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "RES",
+                        5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Santidad_ciega_1",
+        "name": "Santidad ciega",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la habilidad en un 50%\n-Permite sobrevivir a un golpe letal si la unidad tiene m\u00e1s de un 1 de PV.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            11,
+            37
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "SKL",
+                        1.5
+                    ]
+                ]
+            ],
+            [
+                "TrueMiracle",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Promesa",
+        "name": "Promesa",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la magia y suerte en un 30%.\n-Divide la experiencia en dos, pero aumenta en 1.5.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            7,
+            46
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Promesa_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Promesa_1",
+        "name": "Promesa",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la magia y suerte en un 30%.\n-Divide la experiencia en dos, pero aumenta en 1.5.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            7,
+            46
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "MAG",
+                        "1.5"
+                    ],
+                    [
+                        "LCK",
+                        "1.5"
+                    ]
+                ]
+            ],
+            [
+                "exp_multiplier",
+                0.5
+            ]
+        ]
+    },
+    {
+        "nid": "Pirateria",
+        "name": "Pirateria",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta el ataque y defensa en un 30%.\n-Por cada dos turnos, el ataque aumentara en uno. (Maximo 10)",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            11,
+            49
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Pirateria_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Pirateria_1",
+        "name": "Pirateria",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta el ataque y defensa en un 30%.\n-Por cada dos turnos, el ataque aumentara en uno. (Maximo 10)",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            11,
+            49
+        ],
+        "components": [
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "STR",
+                        1.3
+                    ],
+                    [
+                        "DEF",
+                        1.3
+                    ]
+                ]
+            ],
+            [
+                "hidden",
+                null
+            ],
+            [
+                "condition",
+                "game.turncount % 2 == 1"
+            ],
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        1
+                    ]
+                ]
+            ],
+            [
+                "stack",
+                10
+            ]
+        ]
+    },
+    {
+        "nid": "Amor_Puro",
+        "name": "Amor puro",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la resistencia en 50%\n-Te regeneras un 15% del PV Maximo.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            37
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Amor_Puro_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Amor_Puro_1",
+        "name": "Amor puro",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la resistencia en 50%\n-Te regeneras un 15% del PV Maximo.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            37
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "RES",
+                        1.5
+                    ]
+                ]
+            ],
+            [
+                "regeneration",
+                0.15
+            ]
+        ]
+    },
+    {
+        "nid": "Nobleza_Odiada",
+        "name": "Nobleza odiada",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta el defensa y resistencia en un 30%.\n-Recuperaras 3 de Mana por cada muerte.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            21
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Nobleza_Odiada_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Nobleza_Odiada_1",
+        "name": "Nobleza odiada",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta el defensa y resistencia en un 30%.\n-Recuperaras 3 de Mana por cada muerte.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            21
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "DEF",
+                        1.3
+                    ],
+                    [
+                        "RES",
+                        1.3
+                    ]
+                ]
+            ],
+            [
+                "mana_on_kill",
+                3
+            ]
+        ]
+    },
+    {
+        "nid": "Ira_de_plebeya",
+        "name": "Ira de plebeya",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta el ataque en un 50%.\n-Permite recuperarte 5 de PV por cada muerte.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            18
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Ira_de_plebeya_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Ira_de_plebeya_1",
+        "name": "Ira de plebeya",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta el ataque en un 50%.\n-Permite recuperarte 5 de PV por cada muerte.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            18
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "STR",
+                        1.5
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Maldicion_putrefacta",
+        "name": "Maldici\u00f3n putrefacta",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la velocidad y magia en un 30%.\n-Duplica las probabilidades de realizar un golpe critico en el siguiente golpe.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            7,
+            23
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Maldicion_putrefacta_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Maldicion_putrefacta_1",
+        "name": "Maldici\u00f3n putrefacta",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la velocidad y magia en un 30%.\n-Duplica las probabilidades de realizar un golpe critico en el siguiente golpe.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            7,
+            23
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "MAG",
+                        1.3
+                    ],
+                    [
+                        "SPD",
+                        1.3
+                    ]
+                ]
+            ],
+            [
+                "pcc_static",
+                2.0
+            ]
+        ]
+    },
+    {
+        "nid": "Sabiduria",
+        "name": "Sabidur\u00eda",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la magia en un 50%.\n-Reduce el da\u00f1o recibido en un 25%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            10,
+            32
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Sabiduria_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Sabiduria_1",
+        "name": "Sabidur\u00eda",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la magia en un 50%.\n-Reduce el da\u00f1o recibido en un 25%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            10,
+            32
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "MAG",
+                        1.5
+                    ]
+                ]
+            ],
+            [
+                "resist_multiplier",
+                0.75
+            ]
+        ]
+    },
+    {
+        "nid": "Impulso",
+        "name": "Impulso",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta todas las estadisticas en un 5%.\n-Duplica la experiencia recibida.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            14,
+            32
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Impulso_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Impulso_1",
+        "name": "Impulso",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta todas las estadisticas en un 5%.\n-Duplica la experiencia recibida.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            14,
+            32
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "STR",
+                        1.05
+                    ],
+                    [
+                        "MAG",
+                        1.05
+                    ],
+                    [
+                        "SKL",
+                        1.05
+                    ],
+                    [
+                        "SPD",
+                        1.05
+                    ],
+                    [
+                        "LCK",
+                        1.05
+                    ],
+                    [
+                        "DEF",
+                        1.05
+                    ],
+                    [
+                        "RES",
+                        1.05
+                    ]
+                ]
+            ],
+            [
+                "exp_multiplier",
+                2.0
+            ]
+        ]
+    },
+    {
+        "nid": "Desprecio",
+        "name": "Desprecio",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la magia y habilidad en un 30%.\n-Aumenta el critico en un 25%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            4,
+            43
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Desprecio_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Desprecio_1",
+        "name": "Desprecio",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la magia y habilidad en un 30%.\n-Aumenta el critico en un 25%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            4,
+            43
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "MAG",
+                        1.3
+                    ],
+                    [
+                        "SKL",
+                        1.3
+                    ]
+                ]
+            ],
+            [
+                "crit",
+                25
+            ]
+        ]
+    },
+    {
+        "nid": "Orgullo",
+        "name": "Orgullo",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la magia y resistencia en un 30%.\n-Aumenta la precisi\u00f3n en un 50%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            28
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Orgullo_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Orgullo_1",
+        "name": "Orgullo",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la magia y resistencia en un 30%.\n-Aumenta la precisi\u00f3n en un 50%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            28
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "MAG",
+                        1.3
+                    ],
+                    [
+                        "RES",
+                        1.3
+                    ]
+                ]
+            ],
+            [
+                "hit",
+                50
+            ]
+        ]
+    },
+    {
+        "nid": "Humildad",
+        "name": "Humildad",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la velocidad y defensa en un 30%.\n-Aumenta la evasi\u00f3n en un 50%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            5,
+            27
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Humildad_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Humildad_1",
+        "name": "Humildad",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta la velocidad y defensa en un 30%.\n-Aumenta la evasi\u00f3n en un 50%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            5,
+            27
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "SPD",
+                        1.3
+                    ],
+                    [
+                        "DEF",
+                        1.3
+                    ]
+                ]
+            ],
+            [
+                "avoid",
+                50
+            ]
+        ]
+    },
+    {
+        "nid": "Valentia",
+        "name": "Valentia",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta todas las estadisticas en un 15%.\n-Aumenta los crecimientos en un 10% y duplica la Constituci\u00f3n.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            19
+        ],
+        "components": [
+            [
+                "pairup_bonus",
+                "Forest_1"
+            ]
+        ]
+    },
+    {
+        "nid": "Valentia_1",
+        "name": "Valentia",
+        "desc": "Si la unidad esta agrupada:\n-Aumenta todas las estadisticas en un 15%.\n-Aumenta los crecimientos en un 10% y duplica la Constituci\u00f3n.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            8,
+            19
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "stat_multiplier",
+                [
+                    [
+                        "STR",
+                        "1.15"
+                    ],
+                    [
+                        "MAG",
+                        "1.15"
+                    ],
+                    [
+                        "SKL",
+                        "1.15"
+                    ],
+                    [
+                        "SPD",
+                        "1.15"
+                    ],
+                    [
+                        "LCK",
+                        "1.15"
+                    ],
+                    [
+                        "DEF",
+                        "1.15"
+                    ],
+                    [
+                        "RES",
+                        "1.15"
+                    ],
+                    [
+                        "CON",
+                        2
+                    ]
+                ]
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        10
+                    ],
+                    [
+                        "STR",
+                        10
+                    ],
+                    [
+                        "MAG",
+                        10
+                    ],
+                    [
+                        "SKL",
+                        10
+                    ],
+                    [
+                        "SPD",
+                        10
+                    ],
+                    [
+                        "LCK",
+                        10
+                    ],
+                    [
+                        "DEF",
+                        10
+                    ],
+                    [
+                        "RES",
+                        10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "v",
+        "name": "v",
+        "desc": "",
+        "icon_nid": "Lance",
+        "icon_index": [
+            0,
+            1
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        10
+                    ],
+                    [
+                        "STR",
+                        10
+                    ],
+                    [
+                        "MAG",
+                        10
+                    ],
+                    [
+                        "SKL",
+                        10
+                    ],
+                    [
+                        "SPD",
+                        10
+                    ],
+                    [
+                        "LCK",
+                        10
+                    ],
+                    [
+                        "DEF",
+                        10
+                    ],
+                    [
+                        "RES",
+                        10
+                    ]
+                ]
+            ]
+        ]
+    },
+    {
+        "nid": "Velocista",
+        "name": "Velocista",
+        "desc": "Facilita la evasi\u00f3n y la precisi\u00f3n en un contraataque.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            6,
+            4
+        ],
+        "components": [
+            [
+                "combat_condition",
+                "mode == 'defense'"
+            ],
+            [
+                "hit",
+                20
+            ],
+            [
+                "avoid",
+                20
+            ]
+        ]
+    },
+    {
+        "nid": "Fuego_de_Velthomer",
+        "name": "Fuego de Velthomer",
+        "desc": "Si la unidad usa un tomo de fuego, aumentara la resistencia de da\u00f1os\nen un 25% y aumentara los criticos en un 25%.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            12,
+            33
+        ],
+        "components": [
+            [
+                "condition",
+                "unit.get_weapon() and item_system.weapon_type(unit, unit.get_weapon()) == 'Fire'"
+            ],
+            [
+                "resist_multiplier",
+                0.75
+            ],
+            [
+                "crit",
+                25
+            ]
+        ]
+    },
+    {
+        "nid": "Belleza_encantadora",
+        "name": "Belleza encantadora",
+        "desc": "Conforme pase el combate, por cada 5 turnos, todas los crecimientos\nen 2%. (Se maximiza cuando llega a los 20%)",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            31
+        ],
+        "components": [
+            [
+                "condition",
+                "game.turncount % 5 == 1"
+            ],
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        2
+                    ],
+                    [
+                        "STR",
+                        2
+                    ],
+                    [
+                        "MAG",
+                        2
+                    ],
+                    [
+                        "SKL",
+                        2
+                    ],
+                    [
+                        "SPD",
+                        2
+                    ],
+                    [
+                        "LCK",
+                        2
+                    ],
+                    [
+                        "DEF",
+                        2
+                    ],
+                    [
+                        "RES",
+                        2
+                    ]
+                ]
+            ],
+            [
+                "stack",
+                10
+            ]
+        ]
+    },
+    {
+        "nid": "Ofensiva_Adelantada",
+        "name": "Ofensiva Adelantada",
+        "desc": "Aumenta el da\u00f1o en +6 si la unidad inicia el combate.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            0,
+            18
+        ],
+        "components": [
+            [
+                "condition",
+                "mode == 'attack'"
+            ],
+            [
+                "damage",
+                6
+            ]
+        ]
+    },
+    {
+        "nid": "Canto_1",
+        "name": "Canto+",
+        "desc": "Permite moverse hasta despu\u00e9s de haber atacado.",
+        "icon_nid": "Habilidades",
+        "icon_index": [
+            1,
+            32
+        ],
+        "components": [
+            [
+                "canto_plus",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Ladron_formula",
+        "name": "Ladron formula",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "alternate_damage_formula",
+                "DAMAGE_2"
+            ],
+            [
+                "hidden",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Sangre_Cebolla",
+        "name": "Cebolla",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "growth_change",
+                [
+                    [
+                        "HP",
+                        5
+                    ],
+                    [
+                        "STR",
+                        5
+                    ],
+                    [
+                        "MAG",
+                        5
+                    ],
+                    [
+                        "SKL",
+                        5
+                    ],
+                    [
+                        "SPD",
+                        5
+                    ],
+                    [
+                        "LCK",
+                        5
+                    ],
+                    [
+                        "DEF",
+                        5
+                    ],
+                    [
+                        "RES",
+                        5
+                    ]
+                ]
+            ],
+            [
+                "stat_change_expression",
+                [
+                    [
+                        "STR",
+                        "1.25"
+                    ],
+                    [
+                        "MAG",
+                        "1.25"
+                    ],
+                    [
+                        "SKL",
+                        "1.25"
+                    ],
+                    [
+                        "SPD",
+                        "1.25"
+                    ],
+                    [
+                        "LCK",
+                        "1.25"
+                    ],
+                    [
+                        "DEF",
+                        "1.25"
+                    ],
+                    [
+                        "RES",
+                        "1.25"
+                    ]
+                ]
+            ],
+            [
+                "hidden",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Motivacion",
+        "name": "Motivacion",
+        "desc": "",
+        "icon_nid": "Skills",
+        "icon_index": [
+            4,
+            4
+        ],
+        "components": [
+            [
+                "stat_change",
+                [
+                    [
+                        "STR",
+                        5
+                    ],
+                    [
+                        "MAG",
+                        5
+                    ],
+                    [
+                        "SKL",
+                        5
+                    ],
+                    [
+                        "SPD",
+                        5
+                    ],
+                    [
+                        "LCK",
+                        5
+                    ],
+                    [
+                        "DEF",
+                        5
+                    ],
+                    [
+                        "RES",
+                        5
+                    ]
+                ]
+            ],
+            [
+                "hidden",
+                null
+            ]
+        ]
+    },
+    {
+        "nid": "Nihil",
+        "name": "Nihil",
+        "desc": "Evita los golpes criticos y niega el da\u00f1o efectivo.",
+        "icon_nid": "23",
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "negate_tags",
+                [
+                    "Sword",
+                    "Horse",
+                    "Dragon",
+                    "Armor",
+                    "Flying",
+                    "Monster",
+                    "Magical",
+                    "Wyvern"
+                ]
+            ],
+            [
+                "crit_avoid",
+                999
+            ]
+        ]
+    },
+    {
+        "nid": "Escondidos",
+        "name": "new_1",
+        "desc": "",
+        "icon_nid": null,
+        "icon_index": [
+            0,
+            0
+        ],
+        "components": [
+            [
+                "hidden",
+                null
+            ],
+            [
+                "avoid",
+                9999
+            ]
+        ]
+    },
+    {
+        "nid": "Sol",
+        "name": "Sol",
+        "desc": "Recupera vida del da\u00f1o que este realiza al enemigo.",
+        "icon_nid": "Skills",
+        "icon_index": [
+            4,
+            2
+        ],
+        "components": [
+            [
+                "proc_rate",
+                "EQUATION_3"
+            ],
+            [
+                "lifelink",
+                1.0
+            ]
+        ]
+    }
+]

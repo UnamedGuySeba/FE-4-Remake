@@ -1,0 +1,675 @@
+[
+    {
+        "nid": "0",
+        "name": "Judgral",
+        "tilemap": "New Tilemap_7",
+        "music": "Velthomer-Palace",
+        "overworld_nodes": [
+            {
+                "nid": "1",
+                "name": "New Location",
+                "pos": [
+                    18,
+                    26
+                ],
+                "icon": "palace",
+                "level": "3",
+                "menu_options": [
+                    {
+                        "nid": "Armeria",
+                        "event": null,
+                        "option_name": "Armeria",
+                        "visible": false,
+                        "enabled": false
+                    }
+                ]
+            },
+            {
+                "nid": "5",
+                "name": "Chronos",
+                "pos": [
+                    19,
+                    27
+                ],
+                "icon": "town",
+                "level": "5",
+                "menu_options": [
+                    {
+                        "nid": "New_Event",
+                        "event": null,
+                        "option_name": "",
+                        "visible": true,
+                        "enabled": true
+                    }
+                ]
+            },
+            {
+                "nid": "6",
+                "name": "Peruluka",
+                "pos": [
+                    26,
+                    25
+                ],
+                "icon": "castle",
+                "level": "6",
+                "menu_options": [
+                    {
+                        "nid": "New Event",
+                        "event": null,
+                        "option_name": "",
+                        "visible": true,
+                        "enabled": true
+                    }
+                ]
+            },
+            {
+                "nid": "7",
+                "name": "Luthecia",
+                "pos": [
+                    29,
+                    27
+                ],
+                "icon": "map_node",
+                "level": "6x",
+                "menu_options": []
+            },
+            {
+                "nid": "8",
+                "name": "Melgen",
+                "pos": [
+                    28,
+                    23
+                ],
+                "icon": "fort",
+                "level": "7",
+                "menu_options": []
+            },
+            {
+                "nid": "0",
+                "name": "Darna",
+                "pos": [
+                    28,
+                    16
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "2",
+                "name": "New Location",
+                "pos": [
+                    28,
+                    13
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "3",
+                "name": "Rivough",
+                "pos": [
+                    34,
+                    11
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "9",
+                "name": "New Location",
+                "pos": [
+                    32,
+                    7
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "10",
+                "name": "New Location",
+                "pos": [
+                    25,
+                    7
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "11",
+                "name": "Chalpy",
+                "pos": [
+                    18,
+                    21
+                ],
+                "icon": "map_node",
+                "level": "0",
+                "menu_options": []
+            },
+            {
+                "nid": "12",
+                "name": "New Location",
+                "pos": [
+                    21,
+                    19
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "13",
+                "name": "New Location",
+                "pos": [
+                    17,
+                    17
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "14",
+                "name": "New Location",
+                "pos": [
+                    18,
+                    16
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "15",
+                "name": "New Location",
+                "pos": [
+                    14,
+                    16
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "16",
+                "name": "Jungby",
+                "pos": [
+                    14,
+                    22
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "17",
+                "name": "Evans",
+                "pos": [
+                    10,
+                    22
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "18",
+                "name": "Genoa",
+                "pos": [
+                    12,
+                    27
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "19",
+                "name": "Marpha",
+                "pos": [
+                    7,
+                    28
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "20",
+                "name": "Verdane",
+                "pos": [
+                    4,
+                    24
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "21",
+                "name": "New Location",
+                "pos": [
+                    6,
+                    21
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "22",
+                "name": "New Location",
+                "pos": [
+                    2,
+                    17
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "23",
+                "name": "New Location",
+                "pos": [
+                    8,
+                    16
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "24",
+                "name": "New Location",
+                "pos": [
+                    9,
+                    14
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "25",
+                "name": "New Location",
+                "pos": [
+                    4,
+                    13
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "26",
+                "name": "New Location",
+                "pos": [
+                    5,
+                    11
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "27",
+                "name": "New Location",
+                "pos": [
+                    10,
+                    9
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "28",
+                "name": "New Location",
+                "pos": [
+                    11,
+                    5
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "29",
+                "name": "New Location",
+                "pos": [
+                    22,
+                    2
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "30",
+                "name": "New Location",
+                "pos": [
+                    15,
+                    8
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "31",
+                "name": "New Location",
+                "pos": [
+                    17,
+                    10
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "32",
+                "name": "New Location",
+                "pos": [
+                    31,
+                    2
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "33",
+                "name": "New Location",
+                "pos": [
+                    36,
+                    4
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "4",
+                "name": "New Location",
+                "pos": [
+                    36,
+                    8
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "34",
+                "name": "New Location",
+                "pos": [
+                    22,
+                    8
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "35",
+                "name": "New Location",
+                "pos": [
+                    21,
+                    14
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "36",
+                "name": "New Location",
+                "pos": [
+                    32,
+                    21
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "37",
+                "name": "New Location",
+                "pos": [
+                    34,
+                    24
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "38",
+                "name": "New Location",
+                "pos": [
+                    36,
+                    20
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "39",
+                "name": "New Location",
+                "pos": [
+                    37,
+                    17
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "40",
+                "name": "New Location",
+                "pos": [
+                    33,
+                    17
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "41",
+                "name": "New Location",
+                "pos": [
+                    30,
+                    25
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "42",
+                "name": "New Location",
+                "pos": [
+                    33,
+                    27
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "43",
+                "name": "New Location",
+                "pos": [
+                    34,
+                    31
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            },
+            {
+                "nid": "44",
+                "name": "New Location",
+                "pos": [
+                    31,
+                    32
+                ],
+                "icon": "map_node",
+                "level": null,
+                "menu_options": []
+            }
+        ],
+        "map_paths": {
+            "(19, 27)-(26, 25)": [
+                [
+                    19,
+                    27
+                ],
+                [
+                    24,
+                    27
+                ],
+                [
+                    26,
+                    25
+                ]
+            ],
+            "(18, 26)-(19, 27)": [
+                [
+                    19,
+                    27
+                ],
+                [
+                    18,
+                    26
+                ]
+            ],
+            "(26, 25)-(29, 27)": [
+                [
+                    26,
+                    25
+                ],
+                [
+                    28,
+                    27
+                ],
+                [
+                    29,
+                    27
+                ]
+            ],
+            "(26, 25)-(28, 23)": [
+                [
+                    26,
+                    25
+                ],
+                [
+                    28,
+                    23
+                ]
+            ],
+            "(28, 13)-(28, 16)": [
+                [
+                    28,
+                    16
+                ],
+                [
+                    28,
+                    13
+                ]
+            ],
+            "(28, 13)-(34, 11)": [
+                [
+                    28,
+                    13
+                ],
+                [
+                    32,
+                    13
+                ],
+                [
+                    34,
+                    11
+                ]
+            ],
+            "(34, 11)-(36, 8)": [
+                [
+                    34,
+                    11
+                ],
+                [
+                    36,
+                    9
+                ],
+                [
+                    36,
+                    8
+                ]
+            ],
+            "(28, 16)-(28, 23)": [
+                [
+                    28,
+                    23
+                ],
+                [
+                    28,
+                    21
+                ],
+                [
+                    27,
+                    20
+                ],
+                [
+                    27,
+                    17
+                ],
+                [
+                    28,
+                    16
+                ]
+            ],
+            "(25, 7)-(32, 7)": [
+                [
+                    32,
+                    7
+                ],
+                [
+                    31,
+                    8
+                ],
+                [
+                    29,
+                    8
+                ],
+                [
+                    27,
+                    8
+                ],
+                [
+                    26,
+                    8
+                ],
+                [
+                    25,
+                    7
+                ]
+            ]
+        },
+        "border_tile_width": 0
+    },
+    {
+        "nid": "Chronology",
+        "name": "Overworld 1",
+        "tilemap": "New Tilemap_23",
+        "music": null,
+        "overworld_nodes": [],
+        "map_paths": {},
+        "border_tile_width": 0
+    }
+]

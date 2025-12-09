@@ -1,0 +1,5150 @@
+[
+    {
+        "unit1": "Jugadora_Chalpy",
+        "unit2": "Nanna",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 19,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 46,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 73,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Julia",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 40,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 80,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 160,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 320,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 900,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 5.0,
+                "accuracy": 15.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Datil",
+        "unit2": "Seliph",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 0.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 3.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 6.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 1.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 9.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 12.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 15.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Datil",
+        "unit2": "Dalvin",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 0.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 3.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 6.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 1.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 9.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 12.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 15.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Rydia",
+        "unit2": "Seliph",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 20.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 25.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Rydia",
+        "unit2": "Arthur",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 20.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 25.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Rydia",
+        "unit2": "Amid",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 20.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 25.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Rydia",
+        "unit2": "Ced",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 20.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 25.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Rydia",
+        "unit2": "Hawk",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 20.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 25.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Maya",
+        "unit2": "Seliph",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 5.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 10.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 9.0,
+                "avoid": 15.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 20.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 25.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Maya",
+        "unit2": "Diarmud",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Maya",
+        "unit2": "Tristan",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Maya",
+        "unit2": "Oifey",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 5.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 10.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 9.0,
+                "avoid": 15.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 20.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 25.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Maya",
+        "unit2": "Finn",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 5.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 10.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 9.0,
+                "avoid": 15.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 20.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 25.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Maya",
+        "unit2": "Ares",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 5.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 10.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 9.0,
+                "avoid": 15.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 20.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 25.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Kevin",
+        "unit2": "Fee",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Kevin",
+        "unit2": "Hermina",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Kevin",
+        "unit2": "Karin",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 120,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 170,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 255,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Chalpy",
+        "unit2": "Diarmud",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 40,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 85,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 135,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 205,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Chalpy",
+        "unit2": "Lester",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 19,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 46,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 73,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Chalpy",
+        "unit2": "Patty",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 19,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 46,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 73,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Chalpy",
+        "unit2": "Febail",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 19,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 46,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 73,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Chalpy",
+        "unit2": "Fee",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 19,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 46,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 73,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Marina",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 0.0,
+                "accuracy": 5.0,
+                "avoid": 1.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 65,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 2.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 125,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 1.0,
+                "accuracy": 15.0,
+                "avoid": 3.0,
+                "crit": 6.0,
+                "dodge": 6.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 190,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 20.0,
+                "avoid": 4.0,
+                "crit": 8.0,
+                "dodge": 8.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 300,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 2.0,
+                "accuracy": 25.0,
+                "avoid": 5.0,
+                "crit": 10.0,
+                "dodge": 10.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Astrid",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 85,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 160,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 15.0,
+                "dodge": 9.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 255,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 4.0,
+                "accuracy": 30.0,
+                "avoid": 30.0,
+                "crit": 20.0,
+                "dodge": 15.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 450,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 5.0,
+                "accuracy": 40.0,
+                "avoid": 40.0,
+                "crit": 25.0,
+                "dodge": 21.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Aisha",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 2.0,
+                "avoid": 4.0,
+                "crit": 1.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 85,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 0.0,
+                "accuracy": 4.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 4.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 160,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 8.0,
+                "crit": 3.0,
+                "dodge": 6.0,
+                "attack_speed": 0.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 255,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 2.0,
+                "accuracy": 8.0,
+                "avoid": 10.0,
+                "crit": 4.0,
+                "dodge": 8.0,
+                "attack_speed": 0.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 450,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 13.0,
+                "crit": 5.0,
+                "dodge": 10.0,
+                "attack_speed": 0.0,
+                "defense_speed": 3.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Daniela",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Jugadora_Chalpy",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 85,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 160,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 15.0,
+                "dodge": 9.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 255,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 4.0,
+                "accuracy": 30.0,
+                "avoid": 30.0,
+                "crit": 20.0,
+                "dodge": 15.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 450,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 5.0,
+                "accuracy": 40.0,
+                "avoid": 40.0,
+                "crit": 25.0,
+                "dodge": 21.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Julia",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 10,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 1.0,
+                "avoid": 1.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 25,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 2.0,
+                "avoid": 2.0,
+                "crit": 2.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 50,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 4.0,
+                "accuracy": 4.0,
+                "avoid": 3.0,
+                "crit": 3.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 95,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 5.0,
+                "accuracy": 6.0,
+                "avoid": 4.0,
+                "crit": 4.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 150,
+                "gate": "",
+                "damage": 6.0,
+                "resist": 6.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Tine",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 12.0,
+                "avoid": 8.0,
+                "crit": 6.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 24.0,
+                "avoid": 16.0,
+                "crit": 12.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 36.0,
+                "avoid": 24.0,
+                "crit": 18.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 4.0,
+                "accuracy": 48.0,
+                "avoid": 32.0,
+                "crit": 24.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 5.0,
+                "accuracy": 60.0,
+                "avoid": 40.0,
+                "crit": 30.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Linda",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 12.0,
+                "avoid": 8.0,
+                "crit": 6.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 24.0,
+                "avoid": 16.0,
+                "crit": 12.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 36.0,
+                "avoid": 24.0,
+                "crit": 18.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 4.0,
+                "accuracy": 48.0,
+                "avoid": 32.0,
+                "crit": 24.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 5.0,
+                "accuracy": 60.0,
+                "avoid": 40.0,
+                "crit": 30.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Muirne",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Lana",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Patty",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 3.0,
+                "avoid": 7.0,
+                "crit": 7.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 14.0,
+                "crit": 12.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 21.0,
+                "crit": 16.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 28.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 35.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Daisy",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Lene",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Hermina",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Jeanne_1",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Larcei",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Laylea",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Creidne",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Fee",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Nanna",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Ariana",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 85,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 160,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 255,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 450,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 5.0,
+                "accuracy": 40.0,
+                "avoid": 40.0,
+                "crit": 25.0,
+                "dodge": 21.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            }
+        ]
+    },
+    {
+        "unit1": "Deen",
+        "unit2": "Samarie",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 1.0,
+                "avoid": 5.0,
+                "crit": 1.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 2.0,
+                "avoid": 10.0,
+                "crit": 2.0,
+                "dodge": 6.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 3.0,
+                "avoid": 15.0,
+                "crit": 3.0,
+                "dodge": 9.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 4.0,
+                "avoid": 20.0,
+                "crit": 4.0,
+                "dodge": 12.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 5.0,
+                "avoid": 10.0,
+                "crit": 5.0,
+                "dodge": 15.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Ares",
+        "unit2": "Laylea",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Ares",
+        "unit2": "Lene",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 8.0,
+                "dodge": 6.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 80,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 12.0,
+                "dodge": 9.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 5.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 17.0,
+                "dodge": 12.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 320,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 6.0,
+                "accuracy": 25.0,
+                "avoid": 25.0,
+                "crit": 23.0,
+                "dodge": 15.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Damari",
+        "unit2": "Joseph",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 3.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 6.0,
+                "dodge": 8.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 155,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 9.0,
+                "dodge": 12.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 245,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 3.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 12.0,
+                "dodge": 17.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 380,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 15.0,
+                "dodge": 20.0,
+                "attack_speed": 2.0,
+                "defense_speed": 3.0
+            }
+        ]
+    },
+    {
+        "unit1": "Javier",
+        "unit2": "Ryan",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 20.0,
+                "dodge": 10.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            }
+        ]
+    },
+    {
+        "unit1": "Marina",
+        "unit2": "Aisha",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 3.0,
+                "avoid": 5.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 80,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 10.0,
+                "crit": 3.0,
+                "dodge": 2.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 150,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 1.0,
+                "accuracy": 9.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 225,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 20.0,
+                "crit": 7.0,
+                "dodge": 4.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 300,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 25.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 5.0,
+                "defense_speed": 5.0
+            }
+        ]
+    },
+    {
+        "unit1": "Marina",
+        "unit2": "Ariana",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 1.0,
+                "avoid": 5.0,
+                "crit": 2.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 65,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 10.0,
+                "crit": 5.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 115,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 9.0,
+                "avoid": 15.0,
+                "crit": 9.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Marina",
+        "unit2": "Ryan",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 75,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 125,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Aisha",
+        "unit2": "Ryan",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Aisha",
+        "unit2": "Ariana",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 5.0,
+                "crit": 2.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 10.0,
+                "crit": 4.0,
+                "dodge": 0.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 100,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 1.0,
+                "accuracy": 9.0,
+                "avoid": 15.0,
+                "crit": 6.0,
+                "dodge": 0.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 165,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 12.0,
+                "avoid": 20.0,
+                "crit": 8.0,
+                "dodge": 0.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 230,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 30.0,
+                "crit": 10.0,
+                "dodge": 15.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            }
+        ]
+    },
+    {
+        "unit1": "Ryan",
+        "unit2": "Ariana",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Coirpre",
+        "unit2": "Juana",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 3.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 80,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 4.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 2.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 140,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 5.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 210,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 6.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 4.0,
+                "dodge": 4.0,
+                "attack_speed": 2.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 290,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 7.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 4.0
+            }
+        ]
+    },
+    {
+        "unit1": "Charlot",
+        "unit2": "Juana",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 35,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 3.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 80,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 4.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 140,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 5.0,
+                "accuracy": 9.0,
+                "avoid": 9.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 210,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 6.0,
+                "accuracy": 12.0,
+                "avoid": 12.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 290,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 7.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Kevin",
+        "unit2": "Emma",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 20,
+                "gate": "0",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 2.0,
+                "dodge": 1.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "0",
+                "damage": 2.0,
+                "resist": 1.0,
+                "accuracy": 6.0,
+                "avoid": 6.0,
+                "crit": 4.0,
+                "dodge": 2.0,
+                "attack_speed": 2.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Iucharba",
+        "unit2": "Larcei",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Iuchar",
+        "unit2": "Creidne",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Reinhardt_1",
+        "unit2": "Ishtar",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "S",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 0.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Reinhardt",
+        "unit2": "Leonard",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "B",
+                "requirement": 0,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 0.0,
+                "accuracy": 5.0,
+                "avoid": 0.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Leonard",
+        "unit2": "Ishtar",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "B",
+                "requirement": 0,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Astrid",
+        "unit2": "Diarmud",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 0,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 2.0,
+                "accuracy": 3.0,
+                "avoid": 1.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 3.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 5.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 7.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 0,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 0.0,
+                "avoid": 10.0,
+                "crit": 0.0,
+                "dodge": 0.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Astrid",
+        "unit2": "Tristan",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Astrid",
+        "unit2": "Febail",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Astrid",
+        "unit2": "Asaello",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Astrid",
+        "unit2": "Ced",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Astrid",
+        "unit2": "Hawk",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Astrid",
+        "unit2": "Oifey",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Astrid",
+        "unit2": "Finn",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Hera",
+        "unit2": "Daria",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Daria",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Nanna",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Lene",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Fee",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Linda",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Lara_1",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Muirne",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Patty",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Larcei",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Seliph",
+        "unit2": "Avatar",
+        "one_way": false,
+        "requirements": []
+    },
+    {
+        "unit1": "Jugador_Chalpy_2",
+        "unit2": "Sigurd",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Chalpy",
+        "unit2": "Sigurd",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Friege",
+        "unit2": "Sigurd",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Friege",
+        "unit2": "Sigurd",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Edda",
+        "unit2": "Sigurd",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Edda",
+        "unit2": "Sigurd",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Chalpy_2",
+        "unit2": "Alec",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 20.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 3.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugadora_Chalpy",
+        "unit2": "Alec",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 1.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 3.0,
+                "dodge": 3.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 20.0,
+                "avoid": 15.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 3.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Chalpy_2",
+        "unit2": "Quan",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 5.0,
+                "avoid": 3.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 3.0,
+                "dodge": 2.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Ethlyn",
+        "unit2": "Quan",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "S",
+                "requirement": 0,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 4.0,
+                "accuracy": 15.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 3.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Chalpy_2",
+        "unit2": "Ethlyn",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 0.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 3.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 5.0,
+                "dodge": 10.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Chalpy_2",
+        "unit2": "Naoise",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 3.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Chalpy_2",
+        "unit2": "Azelle",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 0.0,
+                "accuracy": 3.0,
+                "avoid": 10.0,
+                "crit": 1.0,
+                "dodge": 1.0,
+                "attack_speed": 1.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 15.0,
+                "crit": 3.0,
+                "dodge": 2.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Chalpy_2",
+        "unit2": "Edain",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 3.0,
+                "accuracy": 5.0,
+                "avoid": 10.0,
+                "crit": 5.0,
+                "dodge": 3.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 0.0,
+                "resist": 4.0,
+                "accuracy": 10.0,
+                "avoid": 15.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            }
+        ]
+    },
+    {
+        "unit1": "Jugador_Chalpy_2",
+        "unit2": "Brigid",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 25,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 0.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 10.0,
+                "dodge": 3.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 55,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 1.0,
+                "accuracy": 10.0,
+                "avoid": 5.0,
+                "crit": 15.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            }
+        ]
+    },
+    {
+        "unit1": "Alenard",
+        "unit2": "Jhoana",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 1,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 5.0,
+                "dodge": 5.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 2,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 10.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 3,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 15.0,
+                "dodge": 20.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 4,
+                "gate": "",
+                "damage": 4.0,
+                "resist": 4.0,
+                "accuracy": 20.0,
+                "avoid": 20.0,
+                "crit": 20.0,
+                "dodge": 20.0,
+                "attack_speed": 4.0,
+                "defense_speed": 4.0
+            }
+        ]
+    },
+    {
+        "unit1": "Tania",
+        "unit2": "Febail",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 15,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 3.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 6.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 85,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 7.0,
+                "avoid": 7.0,
+                "crit": 9.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 12.0,
+                "dodge": 4.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 250,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 15.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 3.0
+            }
+        ]
+    },
+    {
+        "unit1": "Tania",
+        "unit2": "Lester",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 15,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 3.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 6.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 85,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 7.0,
+                "avoid": 7.0,
+                "crit": 9.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 12.0,
+                "dodge": 4.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 250,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 15.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 3.0
+            }
+        ]
+    },
+    {
+        "unit1": "Tania",
+        "unit2": "Asaello",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 15,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 3.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 6.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 85,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 7.0,
+                "avoid": 7.0,
+                "crit": 9.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 12.0,
+                "dodge": 4.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 250,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 15.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 3.0
+            }
+        ]
+    },
+    {
+        "unit1": "Tania",
+        "unit2": "Deimne",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 15,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 3.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 6.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 85,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 7.0,
+                "avoid": 7.0,
+                "crit": 9.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 12.0,
+                "dodge": 4.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 250,
+                "gate": "",
+                "damage": 3.0,
+                "resist": 3.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 15.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 3.0
+            }
+        ]
+    },
+    {
+        "unit1": "Tania",
+        "unit2": "Linda",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 15,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 5.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 10.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 85,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 7.0,
+                "avoid": 7.0,
+                "crit": 15.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 20.0,
+                "dodge": 4.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 250,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 25.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Tania",
+        "unit2": "Tine",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "D",
+                "requirement": 15,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 3.0,
+                "avoid": 3.0,
+                "crit": 5.0,
+                "dodge": 1.0,
+                "attack_speed": 0.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "C",
+                "requirement": 40,
+                "gate": "",
+                "damage": 1.0,
+                "resist": 1.0,
+                "accuracy": 5.0,
+                "avoid": 5.0,
+                "crit": 10.0,
+                "dodge": 2.0,
+                "attack_speed": 1.0,
+                "defense_speed": 0.0
+            },
+            {
+                "support_rank": "B",
+                "requirement": 85,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 7.0,
+                "avoid": 7.0,
+                "crit": 15.0,
+                "dodge": 3.0,
+                "attack_speed": 1.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "A",
+                "requirement": 160,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 10.0,
+                "avoid": 10.0,
+                "crit": 20.0,
+                "dodge": 4.0,
+                "attack_speed": 2.0,
+                "defense_speed": 1.0
+            },
+            {
+                "support_rank": "S",
+                "requirement": 250,
+                "gate": "",
+                "damage": 2.0,
+                "resist": 2.0,
+                "accuracy": 15.0,
+                "avoid": 15.0,
+                "crit": 25.0,
+                "dodge": 5.0,
+                "attack_speed": 2.0,
+                "defense_speed": 2.0
+            }
+        ]
+    },
+    {
+        "unit1": "Sigurd",
+        "unit2": "Deidre",
+        "one_way": false,
+        "requirements": [
+            {
+                "support_rank": "S",
+                "requirement": 0,
+                "gate": "",
+                "damage": 5.0,
+                "resist": 5.0,
+                "accuracy": 15.0,
+                "avoid": 10.0,
+                "crit": 10.0,
+                "dodge": 5.0,
+                "attack_speed": 3.0,
+                "defense_speed": 3.0
+            }
+        ]
+    }
+]
